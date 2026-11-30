@@ -1,58 +1,58 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T06:21:52.345Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T07:02:04.454Z",
   "lede": {
-    "bold": "今天的开源信号集中在3 个方向：流水线与编排、编辑与后期能力、交互与可控性",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：ViMax 推进了流水线与编排；ffmpeg-skill 推进了编辑与后期能力；openmotion 推进了交互与可控性。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在3 个方向：编辑与后期能力、流水线与编排、模型与推理链路",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：openscreen 推进了编辑与后期能力；InvokeAI 推进了流水线与编排；openfilm 推进了模型与推理链路。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "HKUDS/ViMax",
-      "owner": "HKUDS",
-      "name": "ViMax",
-      "url": "https://github.com/HKUDS/ViMax/commit/01b4696ebb54805dc465f5f815f5ee87891909d8",
-      "date": "2026-11-27",
-      "headline": "ViMax 在配置与参数 + 文档 + Python 后端 / 模型侧提交了一次成块的结构性改动，主题集中在流水线与编排：Add ViMax plugins for Codex and Claude Code",
-      "approach": "技术方案：commit「Add ViMax plugins for Codex and Claude Code」落在 .agents/plugins/marketplace.json、README_ZH.md、agent_runtime/mcp_agent.py、agent_runtime/mcp_jobs.py 等 18 个文件，改动量 +1353 / -82，归类为「流水线与编排」。",
-      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 18 个文件（如 .agents/plugins/marketplace.json、README_ZH.md、agent_runtime/mcp_agent.py），新增 1353 行 / 删除 82 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "流水线与编排"
-    },
-    {
-      "index": "02",
-      "repo": "kajisho5/ffmpeg-skill",
-      "owner": "kajisho5",
-      "name": "ffmpeg-skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill/commit/02feb405c48f172716f859c0e839ef52b3abca4e",
-      "date": "2026-11-29",
-      "headline": "ffmpeg-skill 在配置与参数 + 文档 + Python 后端 / 模型侧提交了一次成块的结构性改动，主题集中在编辑与后期能力：feat: speedramp --speed/--start/--end, try: lines the tool's parser takes, a caption delivery harness (#676, #729)",
-      "approach": "技术方案：commit「feat: speedramp --speed/--start/--end, try: lines the tool's parser takes, a caption delivery harness (#676, #729)」落在 .github/code-budget.json、README.ja.md、README.md、brand/og.png 等 25 个文件，改动量 +1116 / -21，归类为「编辑与后期能力」。",
+      "repo": "getopenscreen/openscreen",
+      "owner": "getopenscreen",
+      "name": "openscreen",
+      "url": "https://github.com/getopenscreen/openscreen/commit/d1711a01dee82eb6b53395de906fdb2293e101f6",
+      "date": "2026-11-21",
+      "headline": "openscreen 在文档 + 测试 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在编辑与后期能力：feat(i18n): add Persian (fa) locale",
+      "approach": "技术方案：commit「feat(i18n): add Persian (fa) locale」落在 AGENTS.md、README.md、electron-builder.json5、electron/i18n.test.ts 等 14 个文件，改动量 +1503 / -2，归类为「编辑与后期能力」。",
       "why": "为什么重要：编辑能力的颗粒度决定成品能否直接交付，而不是只停留在 demo 素材。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 25 个文件（如 .github/code-budget.json、README.ja.md、README.md），新增 1116 行 / 删除 21 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 14 个文件（如 AGENTS.md、README.md、electron-builder.json5），新增 1503 行 / 删除 2 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
       "theme": "编辑与后期能力"
     },
     {
+      "index": "02",
+      "repo": "invoke-ai/InvokeAI",
+      "owner": "invoke-ai",
+      "name": "InvokeAI",
+      "url": "https://github.com/invoke-ai/InvokeAI/commit/669ecdd2a4260ab558bc5c9f152e079be0057b68",
+      "date": "2026-11-29",
+      "headline": "InvokeAI 在文档 + Python 后端 / 模型侧 + 配置与参数提交了一次大规模重构级改动，主题集中在流水线与编排：fix(generation): record every component and setting the graph uses",
+      "approach": "技术方案：commit「fix(generation): record every component and setting the graph uses」落在 docs/src/content/docs/contributing/new-model-integration.mdx、docs/src/content/docs/development/Architecture/media-metadata.mdx、invokeai/app/invocations/metadata.py、invokeai/app/invocations/metadata_constants.py 等 71 个文件，改动量 +6456 / -372，归类为「流水线与编排」。",
+      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 71 个文件（如 docs/src/content/docs/contributing/new-model-integration.mdx、docs/src/content/docs/development/Architecture/media-metadata.mdx、invokeai/app/invocations/metadata.py），新增 6456 行 / 删除 372 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "流水线与编排"
+    },
+    {
       "index": "03",
-      "repo": "nexu-io/openmotion",
-      "owner": "nexu-io",
-      "name": "openmotion",
-      "url": "https://github.com/nexu-io/openmotion/commit/595979d24e723670d6534cd0e5e35cd94df3c767",
-      "date": "2026-11-27",
-      "headline": "openmotion 在界面组件 + 配置与参数 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在交互与可控性：feat(studio): add Black Friday MAGI-2 launch video modal across all locales",
-      "approach": "技术方案：commit「feat(studio): add Black Friday MAGI-2 launch video modal across all locales」落在 studio/src/i18n/campaign-ui.json、studio/src/motion/ExploreBlackFridayHero.tsx、studio/src/motion/Magi2LaunchModal.module.css、studio/src/motion/Magi2LaunchModal.test.tsx 等 9 个文件，改动量 +1676 / -30，归类为「交互与可控性」。",
-      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 9 个文件（如 studio/src/i18n/campaign-ui.json、studio/src/motion/ExploreBlackFridayHero.tsx、studio/src/motion/Magi2LaunchModal.module.css），新增 1676 行 / 删除 30 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "交互与可控性"
+      "repo": "openfilm/openfilm",
+      "owner": "openfilm",
+      "name": "openfilm",
+      "url": "https://github.com/openfilm/openfilm/commit/c78f6b00a8d39e6cf8ae91fae832d6853c1e23af",
+      "date": "2026-11-30",
+      "headline": "openfilm 在配置与参数 + 文档 + 测试提交了一次大规模重构级改动，主题集中在模型与推理链路：OpenFilm 0.5.0",
+      "approach": "技术方案：commit「OpenFilm 0.5.0」落在 .agents/plugins/marketplace.json、.changeset/caption-track-filler-words.md、.changeset/chat-agent-after-undo.md、.changeset/chroma-picker-keeps-selection.md 等 300 个文件，改动量 +347771 / -296435，归类为「模型与推理链路」。",
+      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 300 个文件（如 .agents/plugins/marketplace.json、.changeset/caption-track-filler-words.md、.changeset/chat-agent-after-undo.md），新增 347771 行 / 删除 296435 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "模型与推理链路"
     }
   ],
   "watch": {
-    "repo": "getopenscreen/openscreen",
-    "url": "https://github.com/getopenscreen/openscreen/commit/d1711a01dee82eb6b53395de906fdb2293e101f6",
-    "date": "2026-11-21",
-    "text": "openscreen 在文档 + 测试 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在编辑与后期能力：feat(i18n): add Persian (fa) locale",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +1503 / -2。"
+    "repo": "Lake1059/FFmpegFreeUI",
+    "url": "https://github.com/Lake1059/FFmpegFreeUI/commit/8036f01f345543e2d87e37a7202602ad937b79df",
+    "date": "2026-11-29",
+    "text": "FFmpegFreeUI 在文档提交了一次大规模重构级改动，主题集中在流水线与编排：2026/11/29-1",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +830 / -1235。"
   },
   "scanned": 26,
-  "candidates": 68
+  "candidates": 58
 }
