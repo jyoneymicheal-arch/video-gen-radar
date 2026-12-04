@@ -1,26 +1,39 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T20:44:25.453Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T00:21:21.763Z",
   "lede": {
-    "bold": "今天的开源信号集中在3 个方向：接口与集成、流水线与编排、模型与推理链路",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：diffusers 推进了接口与集成；OpenCreator 推进了流水线与编排；openshorts 推进了模型与推理链路。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在3 个方向：模型与推理链路、接口与集成、流水线与编排",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：Concat 推进了模型与推理链路；openmotion 推进了接口与集成；OpenCreator 推进了流水线与编排。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "huggingface/diffusers",
-      "owner": "huggingface",
-      "name": "diffusers",
-      "url": "https://github.com/huggingface/diffusers/commit/fdb167da1fcff24dcab474609efaf62011dabfdb",
-      "date": "2026-12-01",
-      "headline": "diffusers 在配置与参数 + 服务端接口 + 文档提交了一次成块的结构性改动，主题集中在接口与集成：Add Comfy quantization support for INT8 ConvRot checkpoints",
-      "approach": "技术方案：commit「Add Comfy quantization support for INT8 ConvRot checkpoints」落在 .github/workflows/nightly_tests.yml、docs/source/en/_toctree.yml、docs/source/en/api/quantization.md、docs/source/en/quantization/comfy.md 等 24 个文件，改动量 +1109 / -2，归类为「接口与集成」。",
-      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 24 个文件（如 .github/workflows/nightly_tests.yml、docs/source/en/_toctree.yml、docs/source/en/api/quantization.md），新增 1109 行 / 删除 2 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "接口与集成"
+      "repo": "jub0t/Concat",
+      "owner": "jub0t",
+      "name": "Concat",
+      "url": "https://github.com/jub0t/Concat/commit/5d391cd04e6ecc1991f79a577a4c0a84144b7307",
+      "date": "2026-12-03",
+      "headline": "Concat 在服务端接口 + 界面组件 + 配置与参数提交了一次成块的结构性改动，主题集中在模型与推理链路：feat(captions): style cards that play their line, a Flash style, and a Captions inspector (#939, #950)",
+      "approach": "技术方案：commit「feat(captions): style cards that play their line, a Flash style, and a Captions inspector (#939, #950)」落在 android-native/app/src/main/java/app/concat/editor/api/ConcatApi.kt、android-native/app/src/main/java/app/concat/editor/api/Model.kt、android-native/app/src/main/java/app/concat/editor/ui/editor/Captions.kt、src/crates/concat-api/src/lib.rs 等 47 个文件，改动量 +1258 / -220，归类为「模型与推理链路」。",
+      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 47 个文件（如 android-native/app/src/main/java/app/concat/editor/api/ConcatApi.kt、android-native/app/src/main/java/app/concat/editor/api/Model.kt、android-native/app/src/main/java/app/concat/editor/ui/editor/Captions.kt），新增 1258 行 / 删除 220 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "模型与推理链路"
     },
     {
       "index": "02",
+      "repo": "nexu-io/openmotion",
+      "owner": "nexu-io",
+      "name": "openmotion",
+      "url": "https://github.com/nexu-io/openmotion/commit/69f15883f73694b7506282e4662cc071b6923b45",
+      "date": "2026-12-03",
+      "headline": "openmotion 在前端 / 应用层 + 服务端接口 + 测试提交了一次成块的结构性改动，主题集中在接口与集成：feat(auth): sync an existing OpenDesign session into hosted Studio",
+      "approach": "技术方案：commit「feat(auth): sync an existing OpenDesign session into hosted Studio」落在 shared/entitlement-hooks.ts、src/auth/desktop-handoff.ts、src/auth/oidc.ts、src/auth/routes.ts 等 17 个文件，改动量 +828 / -26，归类为「接口与集成」。",
+      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 17 个文件（如 shared/entitlement-hooks.ts、src/auth/desktop-handoff.ts、src/auth/oidc.ts），新增 828 行 / 删除 26 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "接口与集成"
+    },
+    {
+      "index": "03",
       "repo": "krillinai/OpenCreator",
       "owner": "krillinai",
       "name": "OpenCreator",
@@ -31,28 +44,15 @@
       "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
       "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 72 个文件（如 apps/daemon/src/creator/krillin/adapter.ts、apps/daemon/src/gateway/creator-service-source.ts、apps/daemon/test/integration/creator-gateway-transcription.test.ts），新增 1969 行 / 删除 222 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
       "theme": "流水线与编排"
-    },
-    {
-      "index": "03",
-      "repo": "mutonby/openshorts",
-      "owner": "mutonby",
-      "name": "openshorts",
-      "url": "https://github.com/mutonby/openshorts/commit/370348bd59a51094b60ea8cc6bebc709f2542fb8",
-      "date": "2026-12-02",
-      "headline": "openshorts 在文档 + Python 后端 / 模型侧 + 测试提交了一次成块的结构性改动，主题集中在模型与推理链路：Route text-only model calls to xAI per stage, Gemini as fallback",
-      "approach": "技术方案：commit「Route text-only model calls to xAI per stage, Gemini as fallback」落在 .env.example、CLAUDE.md、README.md、app.py 等 16 个文件，改动量 +1305 / -57，归类为「模型与推理链路」。",
-      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 16 个文件（如 .env.example、CLAUDE.md、README.md），新增 1305 行 / 删除 57 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "模型与推理链路"
     }
   ],
   "watch": {
-    "repo": "nexu-io/openmotion",
-    "url": "https://github.com/nexu-io/openmotion/commit/9ce0a93f9e6a62075ade59c7ee9a4b0bcb8cd30b",
-    "date": "2026-12-02",
-    "text": "openmotion 在前端 / 应用层 + 服务端接口 + 测试提交了一次成块的结构性改动，主题集中在流水线与编排：feat(tracking): add cloud webmcp allowlist, mcp_tool_started, and project_create_result (OPEND-6157)",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +452 / -77。"
+    "repo": "openfilm/openfilm",
+    "url": "https://github.com/openfilm/openfilm/commit/cb5a4e47a769df0309c5391ecb855885dbd505dd",
+    "date": "2026-12-03",
+    "text": "openfilm 在文档 + 前端 / 应用层 + 界面组件提交了一次大规模重构级改动，主题集中在模型与推理链路：OpenFilm 0.5.3",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +8960 / -942。"
   },
   "scanned": 26,
-  "candidates": 67
+  "candidates": 73
 }
