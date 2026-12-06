@@ -1,0 +1,766 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T06:32:19.895Z",
+  "stars": [
+    {
+      "full_name": "heygen-com/hyperframes",
+      "stars": 96339
+    },
+    {
+      "full_name": "OpenMontageInc/OpenMontage",
+      "stars": 85766
+    },
+    {
+      "full_name": "google-ai-edge/mediapipe",
+      "stars": 38038
+    },
+    {
+      "full_name": "Anil-matcha/Open-Generative-AI",
+      "stars": 37863
+    },
+    {
+      "full_name": "huggingface/diffusers",
+      "stars": 35037
+    },
+    {
+      "full_name": "hypit-ai/hypit",
+      "stars": 32530
+    },
+    {
+      "full_name": "browser-use/video-use",
+      "stars": 31961
+    },
+    {
+      "full_name": "facefusion/facefusion",
+      "stars": 30965
+    },
+    {
+      "full_name": "invoke-ai/InvokeAI",
+      "stars": 29244
+    },
+    {
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "stars": 26004
+    },
+    {
+      "full_name": "Vincentwei1021/video-shotcraft",
+      "stars": 25179
+    },
+    {
+      "full_name": "jub0t/Concat",
+      "stars": 24921
+    },
+    {
+      "full_name": "HBAI-Ltd/Toonflow-app",
+      "stars": 23757
+    },
+    {
+      "full_name": "latent-spaces/brag",
+      "stars": 23483
+    },
+    {
+      "full_name": "storytold/filmcraft",
+      "stars": 19534
+    },
+    {
+      "full_name": "Wan-Video/Wan2.2",
+      "stars": 19247
+    },
+    {
+      "full_name": "nexu-io/openmotion",
+      "stars": 18907
+    },
+    {
+      "full_name": "chatfire-AI/huobao-drama",
+      "stars": 18235
+    },
+    {
+      "full_name": "AaronFeng753/Waifu2x-Extension-GUI",
+      "stars": 17298
+    },
+    {
+      "full_name": "yihui-dev/awesome-opus5-5-videos",
+      "stars": 17235
+    },
+    {
+      "full_name": "JuneYaooo/rea-video",
+      "stars": 16510
+    },
+    {
+      "full_name": "leandromoreira/digital_video_introduction",
+      "stars": 16433
+    },
+    {
+      "full_name": "waooAI/waoowaoo",
+      "stars": 15052
+    },
+    {
+      "full_name": "krillinai/OpenCreator",
+      "stars": 14837
+    },
+    {
+      "full_name": "palmier-io/palmier-pro",
+      "stars": 14831
+    },
+    {
+      "full_name": "kajisho5/ffmpeg-skill",
+      "stars": 14557
+    },
+    {
+      "full_name": "kangarooking/cangjie-skill",
+      "stars": 13578
+    },
+    {
+      "full_name": "HKUDS/ViMax",
+      "stars": 13120
+    },
+    {
+      "full_name": "Tencent-Hunyuan/HunyuanVideo",
+      "stars": 12875
+    },
+    {
+      "full_name": "lipku/LiveTalking",
+      "stars": 11779
+    },
+    {
+      "full_name": "Lightricks/LTX-Video",
+      "stars": 11614
+    },
+    {
+      "full_name": "openfilm/openfilm",
+      "stars": 10394
+    },
+    {
+      "full_name": "mutonby/openshorts",
+      "stars": 10294
+    },
+    {
+      "full_name": "kaomei/stickman-video-director",
+      "stars": 10090
+    },
+    {
+      "full_name": "NVlabs/Sana",
+      "stars": 9959
+    },
+    {
+      "full_name": "gyroflow/gyroflow",
+      "stars": 9814
+    },
+    {
+      "full_name": "getopenscreen/openscreen",
+      "stars": 8889
+    },
+    {
+      "full_name": "Lake1059/FFmpegFreeUI",
+      "stars": 8595
+    },
+    {
+      "full_name": "GetStream/Agents",
+      "stars": 8226
+    },
+    {
+      "full_name": "vllm-project/vllm-omni",
+      "stars": 8155
+    },
+    {
+      "full_name": "wide-trace/open-higgsfield",
+      "stars": 7752
+    },
+    {
+      "full_name": "Forget-C/Jellyfish",
+      "stars": 7557
+    },
+    {
+      "full_name": "eternityspring/shuohao-skills",
+      "stars": 7509
+    },
+    {
+      "full_name": "TMElyralab/MuseTalk",
+      "stars": 7151
+    },
+    {
+      "full_name": "ArcReel/ArcReel",
+      "stars": 7139
+    },
+    {
+      "full_name": "yi1108/printfilm",
+      "stars": 7089
+    },
+    {
+      "full_name": "Neet-Nestor/Telegram-Media-Downloader",
+      "stars": 6883
+    },
+    {
+      "full_name": "OpenShot/openshot-qt",
+      "stars": 6879
+    },
+    {
+      "full_name": "Anil-matcha/AI-Youtube-Shorts-Generator",
+      "stars": 6722
+    },
+    {
+      "full_name": "modelscope/FunClip",
+      "stars": 6675
+    },
+    {
+      "full_name": "wiltodelta/remove-ai-watermarks",
+      "stars": 6658
+    },
+    {
+      "full_name": "dramaclaw/dramaclaw",
+      "stars": 6638
+    },
+    {
+      "full_name": "promptslab/Awesome-Prompt-Engineering",
+      "stars": 6473
+    },
+    {
+      "full_name": "YILS-LIN/short-video-factory",
+      "stars": 6401
+    },
+    {
+      "full_name": "WyattBlue/auto-editor",
+      "stars": 6325
+    },
+    {
+      "full_name": "buxuku/SmartSub",
+      "stars": 6271
+    },
+    {
+      "full_name": "FlashML-org/FreeVideo",
+      "stars": 5959
+    },
+    {
+      "full_name": "showlab/Awesome-Video-Diffusion",
+      "stars": 5860
+    },
+    {
+      "full_name": "shinyobjectz/raea",
+      "stars": 5803
+    },
+    {
+      "full_name": "Breakthrough/PySceneDetect",
+      "stars": 5765
+    },
+    {
+      "full_name": "WhiteTowerAI/ohmygame",
+      "stars": 5535
+    },
+    {
+      "full_name": "darkzOGx/youtube-automation-agent",
+      "stars": 5523
+    },
+    {
+      "full_name": "zenstory-ai/drama-skills",
+      "stars": 5425
+    },
+    {
+      "full_name": "GuanYixuan/pyJianYingDraft",
+      "stars": 5181
+    },
+    {
+      "full_name": "nexu-io/html-video",
+      "stars": 4991
+    },
+    {
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "stars": 4960
+    },
+    {
+      "full_name": "hao-ai-lab/FastVideo",
+      "stars": 4873
+    },
+    {
+      "full_name": "scenario-labs/skills",
+      "stars": 4841
+    },
+    {
+      "full_name": "antgroup/echomimic_v2",
+      "stars": 4693
+    },
+    {
+      "full_name": "tmoroney/auto-subs",
+      "stars": 4658
+    },
+    {
+      "full_name": "EvolvingLMMs-Lab/lmms-eval",
+      "stars": 4519
+    },
+    {
+      "full_name": "antgroup/echomimic",
+      "stars": 4341
+    },
+    {
+      "full_name": "Lightricks/ComfyUI-LTXVideo",
+      "stars": 4308
+    },
+    {
+      "full_name": "thu-ml/SageAttention",
+      "stars": 4034
+    },
+    {
+      "full_name": "microsoft/ResearchStudio",
+      "stars": 3934
+    },
+    {
+      "full_name": "Vincentwei1021/anything2explainer",
+      "stars": 3909
+    },
+    {
+      "full_name": "thu-ml/TurboDiffusion",
+      "stars": 3873
+    },
+    {
+      "full_name": "genmoai/mochi",
+      "stars": 3774
+    },
+    {
+      "full_name": "abhiTronix/vidgear",
+      "stars": 3746
+    },
+    {
+      "full_name": "ai-boost/awesome-image-video-prompts",
+      "stars": 3672
+    },
+    {
+      "full_name": "lixiaoxiao9888-create/manju-laoli-skill",
+      "stars": 3662
+    },
+    {
+      "full_name": "diffusionstudio/editor",
+      "stars": 3650
+    },
+    {
+      "full_name": "0xsline/OpenChatCut",
+      "stars": 3500
+    },
+    {
+      "full_name": "zhuyansen/awesome-claude-video-skills",
+      "stars": 3442
+    },
+    {
+      "full_name": "Alisa0808/vox-director",
+      "stars": 3441
+    },
+    {
+      "full_name": "nateherkai/herk-edit-kit",
+      "stars": 3400
+    },
+    {
+      "full_name": "Agentchengfeng/chengfeng-videocut-skills",
+      "stars": 3295
+    },
+    {
+      "full_name": "oil-oil/oil-motion",
+      "stars": 3235
+    },
+    {
+      "full_name": "SharpAI/DeepCamera",
+      "stars": 3157
+    },
+    {
+      "full_name": "UnderleveledBuilder/awesome-short-drama-skills",
+      "stars": 3142
+    },
+    {
+      "full_name": "cclank/lanshu-create-ai-presenter-video",
+      "stars": 3108
+    },
+    {
+      "full_name": "ModelTC/LightX2V",
+      "stars": 3057
+    },
+    {
+      "full_name": "snapotter-hq/SnapOtter",
+      "stars": 3057
+    },
+    {
+      "full_name": "staxrip/staxrip",
+      "stars": 3053
+    },
+    {
+      "full_name": "chengyi-ai/native-subtitle-quote-image",
+      "stars": 3035
+    },
+    {
+      "full_name": "SkyworkAI/Matrix-Game",
+      "stars": 3031
+    },
+    {
+      "full_name": "numz/ComfyUI-SeedVR2_VideoUpscaler",
+      "stars": 3029
+    },
+    {
+      "full_name": "bghira/SimpleTuner",
+      "stars": 2965
+    },
+    {
+      "full_name": "NVlabs/LongLive",
+      "stars": 2962
+    },
+    {
+      "full_name": "digitalsamba/agent-video-toolkit",
+      "stars": 2958
+    },
+    {
+      "full_name": "anonfaded/FadCam",
+      "stars": 2946
+    },
+    {
+      "full_name": "ZeroLu/awesome-seedance",
+      "stars": 2905
+    },
+    {
+      "full_name": "glanderness/BeefTV",
+      "stars": 2830
+    },
+    {
+      "full_name": "YusufB5/ASCILINE",
+      "stars": 2823
+    },
+    {
+      "full_name": "D3voz/openjutsu",
+      "stars": 2814
+    },
+    {
+      "full_name": "FurkanGozukara/Stable-Diffusion",
+      "stars": 2791
+    },
+    {
+      "full_name": "LearnPrompt/awesome-seedance",
+      "stars": 2770
+    },
+    {
+      "full_name": "DozenTwelve/Papermorph",
+      "stars": 2765
+    },
+    {
+      "full_name": "ddalcu/mlx-serve",
+      "stars": 2754
+    },
+    {
+      "full_name": "Vincentwei1021/video-talkcraft",
+      "stars": 2700
+    },
+    {
+      "full_name": "iart-ai/motion-skills",
+      "stars": 2687
+    },
+    {
+      "full_name": "GyanD/codexffmpeg",
+      "stars": 2665
+    },
+    {
+      "full_name": "vita-epfl/Stable-Video-Infinity",
+      "stars": 2634
+    },
+    {
+      "full_name": "xuanyustudio/LocalMiniDrama",
+      "stars": 2612
+    },
+    {
+      "full_name": "gnipbao/story-to-handdrawn-video",
+      "stars": 2585
+    },
+    {
+      "full_name": "shuyu-labs/BigBanana-AI-Director",
+      "stars": 2504
+    },
+    {
+      "full_name": "showlab/Code2Video",
+      "stars": 2496
+    },
+    {
+      "full_name": "zebbern/no-cost-ai",
+      "stars": 2474
+    },
+    {
+      "full_name": "zai-org/GLM-V",
+      "stars": 2409
+    },
+    {
+      "full_name": "walterlow/freecut",
+      "stars": 2397
+    },
+    {
+      "full_name": "HUANGCHIHHUNGLeo/claude-real-video",
+      "stars": 2374
+    },
+    {
+      "full_name": "trykimu/videoeditor",
+      "stars": 2319
+    },
+    {
+      "full_name": "andyhuo520/digital-human-koubo",
+      "stars": 2314
+    },
+    {
+      "full_name": "PKU-YuanGroup/Helios",
+      "stars": 2293
+    },
+    {
+      "full_name": "YouMind-OpenLab/awesome-seedance-2-prompts",
+      "stars": 2279
+    },
+    {
+      "full_name": "jd-opensource/JoyAI-Video-Edit",
+      "stars": 2236
+    },
+    {
+      "full_name": "haziqahmedqasmi/PeakCut",
+      "stars": 2214
+    },
+    {
+      "full_name": "HKUDS/VideoAgent",
+      "stars": 2213
+    },
+    {
+      "full_name": "xhongc/ai_story",
+      "stars": 2179
+    },
+    {
+      "full_name": "Anil-matcha/Seedance-3-API",
+      "stars": 2149
+    },
+    {
+      "full_name": "AcademySoftwareFoundation/OpenTimelineIO",
+      "stars": 2141
+    },
+    {
+      "full_name": "Lynpoint/CyberVerse",
+      "stars": 2130
+    },
+    {
+      "full_name": "Merserk/dlss5-visual-enhancer",
+      "stars": 2118
+    },
+    {
+      "full_name": "pyang5166/gbro-collage-broll",
+      "stars": 2114
+    },
+    {
+      "full_name": "leofan90/Awesome-World-Models",
+      "stars": 2073
+    },
+    {
+      "full_name": "edenfunf/reelmimic",
+      "stars": 2062
+    },
+    {
+      "full_name": "szczyglis-dev/py-gpt",
+      "stars": 2048
+    },
+    {
+      "full_name": "jeremy-prt/bloub",
+      "stars": 2045
+    },
+    {
+      "full_name": "Ebony-Vinyl/EAC-design-world",
+      "stars": 2043
+    },
+    {
+      "full_name": "NVIDIA-AI-Blueprints/video-search-and-summarization",
+      "stars": 2030
+    },
+    {
+      "full_name": "Tejashmakwana/motionmaxxing",
+      "stars": 2010
+    },
+    {
+      "full_name": "neuregex/freefield",
+      "stars": 2003
+    },
+    {
+      "full_name": "OpenImagingLab/FlashVSR",
+      "stars": 1990
+    },
+    {
+      "full_name": "czg86389-hub/muse2api",
+      "stars": 1959
+    },
+    {
+      "full_name": "shijue-aid/aid-studio",
+      "stars": 1952
+    },
+    {
+      "full_name": "harlanhong/awesome-talking-head-generation",
+      "stars": 1947
+    },
+    {
+      "full_name": "JimLiu/baocut",
+      "stars": 1929
+    },
+    {
+      "full_name": "HaD0Yun/CozyClay",
+      "stars": 1917
+    },
+    {
+      "full_name": "mltframework/mlt",
+      "stars": 1890
+    },
+    {
+      "full_name": "veedstudio/open-edit",
+      "stars": 1875
+    },
+    {
+      "full_name": "IliasHad/orcah-studio",
+      "stars": 1872
+    },
+    {
+      "full_name": "Stonewuu/ai-fusion-video",
+      "stars": 1848
+    },
+    {
+      "full_name": "HeyChengC/vibe-knowledge-film",
+      "stars": 1811
+    },
+    {
+      "full_name": "microsoft/Mage",
+      "stars": 1811
+    },
+    {
+      "full_name": "s60sc/ESP32-CAM_MJPEG2SD",
+      "stars": 1809
+    },
+    {
+      "full_name": "cyber-xiaoya/cyber-xiaoya-live",
+      "stars": 1797
+    },
+    {
+      "full_name": "x007xyz/flycut-caption",
+      "stars": 1785
+    },
+    {
+      "full_name": "XiaoyeCodes/code-animation-prompts",
+      "stars": 1769
+    },
+    {
+      "full_name": "Agents365-ai/video-podcast-maker",
+      "stars": 1746
+    },
+    {
+      "full_name": "sirioberati/Genjustsu-Open-Source-Workflow",
+      "stars": 1742
+    },
+    {
+      "full_name": "met4citizen/TalkingHead",
+      "stars": 1733
+    },
+    {
+      "full_name": "scenario-labs/blender-plugin",
+      "stars": 1718
+    },
+    {
+      "full_name": "v-modal/vmodal_sdk_flutter",
+      "stars": 1698
+    },
+    {
+      "full_name": "869413421/ai-moive-studio",
+      "stars": 1681
+    },
+    {
+      "full_name": "livliv-dev/player",
+      "stars": 1679
+    },
+    {
+      "full_name": "dacnay816y62-hub/cinema-dna-21x9x3",
+      "stars": 1645
+    },
+    {
+      "full_name": "MiniMax-AI/MiniMax-MCP",
+      "stars": 1618
+    },
+    {
+      "full_name": "Tencent-Hunyuan/HunyuanWorld-Voyager",
+      "stars": 1615
+    },
+    {
+      "full_name": "BrokenSource/DepthFlow",
+      "stars": 1606
+    },
+    {
+      "full_name": "ant-research/4DAnyone",
+      "stars": 1602
+    },
+    {
+      "full_name": "video-db/Director",
+      "stars": 1602
+    },
+    {
+      "full_name": "OpenShot/libopenshot",
+      "stars": 1596
+    },
+    {
+      "full_name": "vincentsch/explainroo",
+      "stars": 1591
+    },
+    {
+      "full_name": "bytedance/SALMONN",
+      "stars": 1580
+    },
+    {
+      "full_name": "Kedreamix/Awesome-Talking-Head-Synthesis",
+      "stars": 1570
+    },
+    {
+      "full_name": "tin2tin/Pallaidium",
+      "stars": 1568
+    },
+    {
+      "full_name": "xixihhhh/clipforge",
+      "stars": 1566
+    },
+    {
+      "full_name": "pireel/pireel",
+      "stars": 1564
+    },
+    {
+      "full_name": "ffroliva/gflow-cli",
+      "stars": 1521
+    },
+    {
+      "full_name": "HeyChengC/wallstreet-explainer",
+      "stars": 1502
+    },
+    {
+      "full_name": "scraed/LanPaint",
+      "stars": 1502
+    },
+    {
+      "full_name": "Tencent-Hunyuan/Prism",
+      "stars": 1485
+    },
+    {
+      "full_name": "NikoDemon80/ComfyUI-H3-Motion-Context",
+      "stars": 1483
+    },
+    {
+      "full_name": "tejaswigowda/ffmpeg-webCLI",
+      "stars": 1483
+    },
+    {
+      "full_name": "gufo-org/gufo",
+      "stars": 1410
+    },
+    {
+      "full_name": "Vibha-Ramprakash/claude-video-effects",
+      "stars": 1359
+    },
+    {
+      "full_name": "joeseesun/opus-video-prompts",
+      "stars": 1346
+    },
+    {
+      "full_name": "Keys-Wasserman/Imagination-Studio-by-keys-Wasserman",
+      "stars": 1332
+    },
+    {
+      "full_name": "nyanmisaka/ffmpeg-rockchip",
+      "stars": 1323
+    },
+    {
+      "full_name": "thu-ml/Motus",
+      "stars": 1322
+    }
+  ]
+}

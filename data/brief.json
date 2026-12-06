@@ -1,26 +1,39 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T06:44:58.342Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T06:32:19.895Z",
   "lede": {
-    "bold": "今天的开源信号集中在3 个方向：编辑与后期能力、交互与可控性、接口与集成",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：ArcReel 推进了编辑与后期能力；ohmygame 推进了交互与可控性；openmotion 推进了接口与集成。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在2 个方向：交互与可控性、接口与集成",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：Agents 推进了交互与可控性；ArcReel 推进了接口与集成；ohmygame 推进了交互与可控性。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "ArcReel/ArcReel",
-      "owner": "ArcReel",
-      "name": "ArcReel",
-      "url": "https://github.com/ArcReel/ArcReel/commit/e465b808bc53bd0aab1af12bb9e1f1e298853abb",
+      "repo": "GetStream/Agents",
+      "owner": "GetStream",
+      "name": "Agents",
+      "url": "https://github.com/GetStream/Agents/commit/45889e3afa128691286191dbbb16fa3c785d4117",
       "date": "2026-12-05",
-      "headline": "ArcReel 在测试 + 前端 / 应用层 + 界面组件提交了一次大规模重构级改动，主题集中在编辑与后期能力：feat(editor): 统一资产与参考小图大图预览并展示参考生视频当前参考图",
-      "approach": "技术方案：commit「feat(editor): 统一资产与参考小图大图预览并展示参考生视频当前参考图」落在 frontend/e2e/regions/end-frame-picker.spec.ts、frontend/e2e/regions/shot-detail.spec.ts、frontend/src/components/canvas/grid/GridPreviewPanel.test.tsx、frontend/src/components/canvas/grid/GridPreviewPanel.tsx 等 28 个文件，改动量 +1842 / -582，归类为「编辑与后期能力」。",
-      "why": "为什么重要：编辑能力的颗粒度决定成品能否直接交付，而不是只停留在 demo 素材。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 28 个文件（如 frontend/e2e/regions/end-frame-picker.spec.ts、frontend/e2e/regions/shot-detail.spec.ts、frontend/src/components/canvas/grid/GridPreviewPanel.test.tsx），新增 1842 行 / 删除 582 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "编辑与后期能力"
+      "headline": "Agents 在文档 + 配置与参数 + 测试提交了一次大规模重构级改动，主题集中在交互与可控性：feat(kotlin): self-contained AI chat & voice UI/state in stream-agents-android-compose",
+      "approach": "技术方案：commit「feat(kotlin): self-contained AI chat & voice UI/state in stream-agents-android-compose」落在 examples/voice_agents/android_default/.gitignore、examples/voice_agents/android_default/README.md、examples/voice_agents/android_default/app/build.gradle.kts、examples/voice_agents/android_default/app/src/main/AndroidManifest.xml 等 38 个文件，改动量 +5228 / -1146，归类为「交互与可控性」。",
+      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 38 个文件（如 examples/voice_agents/android_default/.gitignore、examples/voice_agents/android_default/README.md、examples/voice_agents/android_default/app/build.gradle.kts），新增 5228 行 / 删除 1146 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "交互与可控性"
     },
     {
       "index": "02",
+      "repo": "ArcReel/ArcReel",
+      "owner": "ArcReel",
+      "name": "ArcReel",
+      "url": "https://github.com/ArcReel/ArcReel/commit/7e35ede89aab227127d63b49e97764b1bd3668af",
+      "date": "2026-12-05",
+      "headline": "ArcReel 在测试 + 前端 / 应用层 + 服务端接口提交了一次大规模重构级改动，主题集中在接口与集成：feat(providers): 重构供应商连通性验证、模型发现与全模态统一模型连接测试",
+      "approach": "技术方案：commit「feat(providers): 重构供应商连通性验证、模型发现与全模态统一模型连接测试」落在 frontend/e2e/regions/providers.spec.ts、frontend/src/api.ts、frontend/src/components/pages/CredentialList.test.tsx、frontend/src/components/pages/CredentialList.tsx 等 59 个文件，改动量 +7835 / -1559，归类为「接口与集成」。",
+      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 59 个文件（如 frontend/e2e/regions/providers.spec.ts、frontend/src/api.ts、frontend/src/components/pages/CredentialList.test.tsx），新增 7835 行 / 删除 1559 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "接口与集成"
+    },
+    {
+      "index": "03",
       "repo": "WhiteTowerAI/ohmygame",
       "owner": "WhiteTowerAI",
       "name": "ohmygame",
@@ -31,28 +44,15 @@
       "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
       "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 19 个文件（如 docs/plugins.md、docs/skills.md、scripts/style-values-baseline.json），新增 1253 行 / 删除 925 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
       "theme": "交互与可控性"
-    },
-    {
-      "index": "03",
-      "repo": "nexu-io/openmotion",
-      "owner": "nexu-io",
-      "name": "openmotion",
-      "url": "https://github.com/nexu-io/openmotion/commit/69f15883f73694b7506282e4662cc071b6923b45",
-      "date": "2026-12-03",
-      "headline": "openmotion 在前端 / 应用层 + 服务端接口 + 测试提交了一次成块的结构性改动，主题集中在接口与集成：feat(auth): sync an existing OpenDesign session into hosted Studio",
-      "approach": "技术方案：commit「feat(auth): sync an existing OpenDesign session into hosted Studio」落在 shared/entitlement-hooks.ts、src/auth/desktop-handoff.ts、src/auth/oidc.ts、src/auth/routes.ts 等 17 个文件，改动量 +828 / -26，归类为「接口与集成」。",
-      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 17 个文件（如 shared/entitlement-hooks.ts、src/auth/desktop-handoff.ts、src/auth/oidc.ts），新增 828 行 / 删除 26 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "接口与集成"
     }
   ],
   "watch": {
-    "repo": "kajisho5/ffmpeg-skill",
-    "url": "https://github.com/kajisho5/ffmpeg-skill/commit/39cad463d5fa041f5132f12d1d6563f71a5cdb95",
-    "date": "2026-12-04",
-    "text": "ffmpeg-skill 在配置与参数 + 文档 + Python 后端 / 模型侧提交了一次成块的结构性改动，主题集中在编辑与后期能力：feat(render): --export-timeline edit.xml writes Final Cut Pro 7 XML (XMEML) for Premiere Pro (#849)",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +785 / -48。"
+    "repo": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes/commit/0403f2823f1fb0f3ee4500fdab4ca385ff3aa7e9",
+    "date": "2026-12-06",
+    "text": "hyperframes 在前端 / 应用层 + 界面组件 + 测试提交了一次大规模重构级改动，主题集中在接口与集成：fix(studio): a sealed preview loads with its token and ticket, and no replacement covers it",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +1291 / -452。"
   },
   "scanned": 26,
-  "candidates": 64
+  "candidates": 66
 }
