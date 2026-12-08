@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T07:01:26.604Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T10:18:45.044Z",
   "lede": {
-    "bold": "今天的开源信号集中在3 个方向：接口与集成、编辑与后期能力、流水线与编排",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：stickman-video-director 推进了接口与集成；openfilm 推进了编辑与后期能力；ArcReel 推进了流水线与编排。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在模型与推理链路",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：hypit 推进了模型与推理链路；Sana 推进了模型与推理链路；ArcReel 推进了模型与推理链路。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "kaomei/stickman-video-director",
-      "owner": "kaomei",
-      "name": "stickman-video-director",
-      "url": "https://github.com/kaomei/stickman-video-director/commit/b05090cd239df39d5543e0a6bc8525fe9fdb4b6b",
-      "date": "2026-12-06",
-      "headline": "stickman-video-director 在配置与参数 + 文档 + 服务端接口提交了一次大规模重构级改动，主题集中在接口与集成：feat(b-mode): add cross-platform B1-B9 reference locks, B6/B8 engines, pantheon pack, and optional SJolt adapter",
-      "approach": "技术方案：commit「feat(b-mode): add cross-platform B1-B9 reference locks, B6/B8 engines, pantheon pack, and optional SJolt adapter」落在 .gitignore、skills/directing-stickman-videos/assets/b8/olympian-pantheon-v1/athena-palace-sheet.jpg、skills/directing-stickman-videos/assets/b8/olympian-pantheon-v1/hades-palace-sheet.jpg、skills/directing-stickman-videos/assets/b8/olympian-pantheon-v1/hades-turnaround-3view.jpg 等 42 个文件，改动量 +3540 / -12，归类为「接口与集成」。",
-      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 42 个文件（如 .gitignore、skills/directing-stickman-videos/assets/b8/olympian-pantheon-v1/athena-palace-sheet.jpg、skills/directing-stickman-videos/assets/b8/olympian-pantheon-v1/hades-palace-sheet.jpg），新增 3540 行 / 删除 12 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "接口与集成"
+      "repo": "hypit-ai/hypit",
+      "owner": "hypit-ai",
+      "name": "hypit",
+      "url": "https://github.com/hypit-ai/hypit/commit/3297121b44aec2483d73b9f9615dfd25d85e875a",
+      "date": "2026-12-07",
+      "headline": "hypit 在配置与参数 + 文档 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在模型与推理链路：feat(happywan): add @hypit/happywan model package, HypiHub routes, and prepare 0.3.8",
+      "approach": "技术方案：commit「feat(happywan): add @hypit/happywan model package, HypiHub routes, and prepare 0.3.8」落在 package.json、packages/happywan/README.md、packages/happywan/package.json、packages/happywan/src/activation.ts 等 16 个文件，改动量 +1932 / -20，归类为「模型与推理链路」。",
+      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 16 个文件（如 package.json、packages/happywan/README.md、packages/happywan/package.json），新增 1932 行 / 删除 20 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "模型与推理链路"
     },
     {
       "index": "02",
-      "repo": "openfilm/openfilm",
-      "owner": "openfilm",
-      "name": "openfilm",
-      "url": "https://github.com/openfilm/openfilm/commit/260775e819d7524d149c32d199306bac40c5ce72",
+      "repo": "NVlabs/Sana",
+      "owner": "NVlabs",
+      "name": "Sana",
+      "url": "https://github.com/NVlabs/Sana/commit/f348d414272a80c3786f8236a7e7098d69dfe404",
       "date": "2026-12-07",
-      "headline": "openfilm 在文档 + 服务端接口 + 配置与参数提交了一次成块的结构性改动，主题集中在编辑与后期能力：Support for exporting the project in OpenTimelineIO format",
-      "approach": "技术方案：commit「Support for exporting the project in OpenTimelineIO format」落在 .changeset/otio-export.md、packages/openfilm/studio/server/zip.mjs、plugins/cut/i18n/en.json、plugins/cut/i18n/es.json 等 20 个文件，改动量 +948 / -34，归类为「编辑与后期能力」。",
-      "why": "为什么重要：编辑能力的颗粒度决定成品能否直接交付，而不是只停留在 demo 素材。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 20 个文件（如 .changeset/otio-export.md、packages/openfilm/studio/server/zip.mjs、plugins/cut/i18n/en.json），新增 948 行 / 删除 34 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "编辑与后期能力"
+      "headline": "Sana 在配置与参数 + 文档 + Python 后端 / 模型侧提交了一次大规模重构级改动，主题集中在模型与推理链路：Add SANA-Video 2.5: text to 768p video with synchronized stereo audio",
+      "approach": "技术方案：commit「Add SANA-Video 2.5: text to 768p video with synchronized stereo audio」落在 .github/workflows/ci.yaml、README.md、asset/all.png、asset/robot-branch-banner.svg 等 28 个文件，改动量 +2806 / -63，归类为「模型与推理链路」。",
+      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 28 个文件（如 .github/workflows/ci.yaml、README.md、asset/all.png），新增 2806 行 / 删除 63 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "模型与推理链路"
     },
     {
       "index": "03",
       "repo": "ArcReel/ArcReel",
       "owner": "ArcReel",
       "name": "ArcReel",
-      "url": "https://github.com/ArcReel/ArcReel/commit/b1bfd064ea7612d6bb01fd094985052220f3e9da",
-      "date": "2026-12-07",
-      "headline": "ArcReel 在配置与参数 + Python 后端 / 模型侧 + 测试提交了一次大规模重构级改动，主题集中在流水线与编排：feat(agent): 彻底重构多引擎 Agent 运行时、安全迁移、双平面计费与 Claude Code 闭环",
-      "approach": "技术方案：commit「feat(agent): 彻底重构多引擎 Agent 运行时、安全迁移、双平面计费与 Claude Code 闭环」落在 .github/dependabot.yml、alembic/env.py、alembic/versions/a8d3f2c9e104_multi_engine_agent_connections_and_safe_migration.py、frontend/e2e/fixtures/recorded/agent-connections.json 等 247 个文件，改动量 +16720 / -25045，归类为「流水线与编排」。",
-      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 247 个文件（如 .github/dependabot.yml、alembic/env.py、alembic/versions/a8d3f2c9e104_multi_engine_agent_connections_and_safe_migration.py），新增 16720 行 / 删除 25045 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "流水线与编排"
+      "url": "https://github.com/ArcReel/ArcReel/commit/8583fb07de68d2c4f7218a3848e7c3de1f1eea38",
+      "date": "2026-12-08",
+      "headline": "ArcReel 在Python 后端 / 模型侧 + 配置与参数 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在模型与推理链路：feat(providers): add unified vendor grouping registry, billing_mode, and Anthropic support",
+      "approach": "技术方案：commit「feat(providers): add unified vendor grouping registry, billing_mode, and Anthropic support」落在 alembic/versions/e5f3b9a8c412_provider_billing_mode_and_credential_autoincrement.py、frontend/e2e/fixtures/recorded/provider-gemini-aistudio-config.json、frontend/e2e/fixtures/recorded/providers.json、frontend/e2e/fixtures/recorded/system-config-model-candidates.json 等 80 个文件，改动量 +8192 / -1232，归类为「模型与推理链路」。",
+      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 80 个文件（如 alembic/versions/e5f3b9a8c412_provider_billing_mode_and_credential_autoincrement.py、frontend/e2e/fixtures/recorded/provider-gemini-aistudio-config.json、frontend/e2e/fixtures/recorded/providers.json），新增 8192 行 / 删除 1232 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "模型与推理链路"
     }
   ],
   "watch": {
-    "repo": "HKUDS/ViMax",
-    "url": "https://github.com/HKUDS/ViMax/commit/6427c3b916fb27acdf923e65199b40914853bc15",
-    "date": "2026-12-06",
-    "text": "ViMax 在文档提交了一次成块的结构性改动，主题集中在模型与推理链路：Streamline bilingual READMEs and document model configuration",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +241 / -488。"
+    "repo": "nexu-io/openmotion",
+    "url": "https://github.com/nexu-io/openmotion/commit/f2c7706b6ab90cdc2ef00e64d4925bfc2a6c6cbb",
+    "date": "2026-12-08",
+    "text": "openmotion 在配置与参数 + 文档 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在模型与推理链路：[OPEND-6240] Sync 101 approved game templates into Motion",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +9259 / -135。"
   },
   "scanned": 26,
-  "candidates": 53
+  "candidates": 67
 }
