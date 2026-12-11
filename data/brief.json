@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T13:41:25.109Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T14:12:46.027Z",
   "lede": {
-    "bold": "今天的开源信号集中在3 个方向：模型与推理链路、交互与可控性、接口与集成",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：diffusers 推进了模型与推理链路；openmotion 推进了交互与可控性；ArcReel 推进了接口与集成。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在3 个方向：模型与推理链路、流水线与编排、交互与可控性",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：diffusers 推进了模型与推理链路；openshorts 推进了流水线与编排；hyperframes 推进了交互与可控性。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
@@ -21,38 +21,38 @@
     },
     {
       "index": "02",
-      "repo": "nexu-io/openmotion",
-      "owner": "nexu-io",
-      "name": "openmotion",
-      "url": "https://github.com/nexu-io/openmotion/commit/b548a15c5c6a5baf36eb3810e4d1cb2d4889564f",
+      "repo": "mutonby/openshorts",
+      "owner": "mutonby",
+      "name": "openshorts",
+      "url": "https://github.com/mutonby/openshorts/commit/a599e9a34ae8973fe7d9210eff001d063e6bebad",
       "date": "2026-12-10",
-      "headline": "openmotion 在文档 + 配置与参数 + 服务端接口提交了一次大规模重构级改动，主题集中在交互与可控性：feat(cutover): add upgrade notice banner, blocking modal, and write-pause switch",
-      "approach": "技术方案：commit「feat(cutover): add upgrade notice banner, blocking modal, and write-pause switch」落在 deploy/.env.example、deploy/README.md、deploy/docker-compose.yml、deploy/k8s/api-deployment.yaml 等 17 个文件，改动量 +1970 / -0，归类为「交互与可控性」。",
-      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 17 个文件（如 deploy/.env.example、deploy/README.md、deploy/docker-compose.yml），新增 1970 行 / 删除 0 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "交互与可控性"
+      "headline": "openshorts 在文档 + Python 后端 / 模型侧 + 界面组件提交了一次成块的结构性改动，主题集中在流水线与编排：feat(mcp): send_feedback, so users' agents can report a missing, failing or confusing tool",
+      "approach": "技术方案：commit「feat(mcp): send_feedback, so users' agents can report a missing, failing or confusing tool」落在 CLAUDE.md、README.md、cloud/__init__.py、cloud/agent_feedback.py 等 11 个文件，改动量 +838 / -8，归类为「流水线与编排」。",
+      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 11 个文件（如 CLAUDE.md、README.md、cloud/__init__.py），新增 838 行 / 删除 8 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "流水线与编排"
     },
     {
       "index": "03",
-      "repo": "ArcReel/ArcReel",
-      "owner": "ArcReel",
-      "name": "ArcReel",
-      "url": "https://github.com/ArcReel/ArcReel/commit/156b7830d2c3d3702958495cdc89741b0fec04c3",
-      "date": "2026-12-10",
-      "headline": "ArcReel 在服务端接口 + 文档 + 配置与参数提交了一次大规模重构级改动，主题集中在接口与集成：feat(dashscope): 接入百炼可灵 V4 生图与 HappyWan 系列视频生成",
-      "approach": "技术方案：commit「feat(dashscope): 接入百炼可灵 V4 生图与 HappyWan 系列视频生成」落在 docs/api-docs/endpoints/README.md、docs/api-docs/endpoints/dashscope-happywan-video.md、docs/api-docs/endpoints/dashscope-kling-image.md、docs/api-docs/providers/dashscope.md 等 41 个文件，改动量 +1665 / -176，归类为「接口与集成」。",
-      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 41 个文件（如 docs/api-docs/endpoints/README.md、docs/api-docs/endpoints/dashscope-happywan-video.md、docs/api-docs/endpoints/dashscope-kling-image.md），新增 1665 行 / 删除 176 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "接口与集成"
+      "repo": "heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes/commit/f20e7eaaca8f7302e5ee6e6590757861c43f6147",
+      "date": "2026-12-11",
+      "headline": "hyperframes 在文档 + 前端 / 应用层 + 测试提交了一次成块的结构性改动，主题集中在交互与可控性：feat(cli): snapshot --elements writes the visible elements of each frame",
+      "approach": "技术方案：commit「feat(cli): snapshot --elements writes the visible elements of each frame」落在 docs/packages/cli.mdx、packages/cli/src/cli.agentMode.test.ts、packages/cli/src/commands/layout-audit.browser.js、packages/cli/src/commands/snapshot.elements.browser.test.ts 等 10 个文件，改动量 +448 / -20，归类为「交互与可控性」。",
+      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 10 个文件（如 docs/packages/cli.mdx、packages/cli/src/cli.agentMode.test.ts、packages/cli/src/commands/layout-audit.browser.js），新增 448 行 / 删除 20 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "交互与可控性"
     }
   ],
   "watch": {
-    "repo": "kaomei/stickman-video-director",
-    "url": "https://github.com/kaomei/stickman-video-director/commit/6c1d68fadf24643fe8254f1e20d131f252bda2e1",
-    "date": "2026-12-10",
-    "text": "stickman-video-director 在文档 + 配置与参数 + Python 后端 / 模型侧提交了一次大规模重构级改动，主题集中在流水线与编排：Publish the B10 Slice of Life workflow and four accepted native references",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +75508 / -116。"
+    "repo": "HKUDS/ViMax",
+    "url": "https://github.com/HKUDS/ViMax/commit/07ac8ff57b59458e841de308b7c3e9beb057f956",
+    "date": "2026-12-11",
+    "text": "ViMax 在Python 后端 / 模型侧 + 配置与参数 + 测试提交了一次成块的结构性改动，主题集中在交互与可控性：Update media and test dependencies to address critical advisories",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +759 / -689。"
   },
   "scanned": 26,
-  "candidates": 72
+  "candidates": 71
 }
