@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T14:12:46.027Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T14:06:01.038Z",
   "lede": {
-    "bold": "今天的开源信号集中在3 个方向：模型与推理链路、流水线与编排、交互与可控性",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：diffusers 推进了模型与推理链路；openshorts 推进了流水线与编排；hyperframes 推进了交互与可控性。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在3 个方向：接口与集成、流水线与编排、交互与可控性",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：OpenMontage 推进了接口与集成；openshorts 推进了流水线与编排；ViMax 推进了交互与可控性。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "huggingface/diffusers",
-      "owner": "huggingface",
-      "name": "diffusers",
-      "url": "https://github.com/huggingface/diffusers/commit/7db8167bea15e9ee2db2dc23d0436ddfa6f719a8",
-      "date": "2026-12-09",
-      "headline": "diffusers 在配置与参数 + 服务端接口 + 文档提交了一次大规模重构级改动，主题集中在模型与推理链路：Add Ideogram 4.6 dev",
-      "approach": "技术方案：commit「Add Ideogram 4.6 dev」落在 docs/source/en/_toctree.yml、docs/source/en/api/loaders/lora.md、docs/source/en/api/models/ideogram4_6_transformer2d.md、docs/source/en/api/pipelines/ideogram4_6.md 等 36 个文件，改动量 +8853 / -0，归类为「模型与推理链路」。",
-      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 36 个文件（如 docs/source/en/_toctree.yml、docs/source/en/api/loaders/lora.md、docs/source/en/api/models/ideogram4_6_transformer2d.md），新增 8853 行 / 删除 0 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "模型与推理链路"
+      "repo": "OpenMontageInc/OpenMontage",
+      "owner": "OpenMontageInc",
+      "name": "OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage/commit/816c0f8aa4ab23ca1b0363282592a6441a1efd28",
+      "date": "2026-12-11",
+      "headline": "OpenMontage 在文档 + 配置与参数 + Python 后端 / 模型侧提交了一次成块的结构性改动，主题集中在接口与集成：feat(3d): add Meshy as a 3d_asset_generation provider",
+      "approach": "技术方案：commit「feat(3d): add Meshy as a 3d_asset_generation provider」落在 .agents/skills/3d-asset-generation/SKILL.md、.env.example、AGENT_GUIDE.md、PROJECT_CONTEXT.md 等 13 个文件，改动量 +1173 / -5，归类为「接口与集成」。",
+      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 13 个文件（如 .agents/skills/3d-asset-generation/SKILL.md、.env.example、AGENT_GUIDE.md），新增 1173 行 / 删除 5 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "接口与集成"
     },
     {
       "index": "02",
@@ -34,25 +34,25 @@
     },
     {
       "index": "03",
-      "repo": "heygen-com/hyperframes",
-      "owner": "heygen-com",
-      "name": "hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes/commit/f20e7eaaca8f7302e5ee6e6590757861c43f6147",
+      "repo": "HKUDS/ViMax",
+      "owner": "HKUDS",
+      "name": "ViMax",
+      "url": "https://github.com/HKUDS/ViMax/commit/07ac8ff57b59458e841de308b7c3e9beb057f956",
       "date": "2026-12-11",
-      "headline": "hyperframes 在文档 + 前端 / 应用层 + 测试提交了一次成块的结构性改动，主题集中在交互与可控性：feat(cli): snapshot --elements writes the visible elements of each frame",
-      "approach": "技术方案：commit「feat(cli): snapshot --elements writes the visible elements of each frame」落在 docs/packages/cli.mdx、packages/cli/src/cli.agentMode.test.ts、packages/cli/src/commands/layout-audit.browser.js、packages/cli/src/commands/snapshot.elements.browser.test.ts 等 10 个文件，改动量 +448 / -20，归类为「交互与可控性」。",
+      "headline": "ViMax 在Python 后端 / 模型侧 + 配置与参数 + 测试提交了一次成块的结构性改动，主题集中在交互与可控性：Update media and test dependencies to address critical advisories",
+      "approach": "技术方案：commit「Update media and test dependencies to address critical advisories」落在 agents/camera_image_generator.py、pipelines/script2video_pipeline.py、pyproject.toml、tests/test_hygiene_guards.py 等 11 个文件，改动量 +759 / -689，归类为「交互与可控性」。",
       "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 10 个文件（如 docs/packages/cli.mdx、packages/cli/src/cli.agentMode.test.ts、packages/cli/src/commands/layout-audit.browser.js），新增 448 行 / 删除 20 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 11 个文件（如 agents/camera_image_generator.py、pipelines/script2video_pipeline.py、pyproject.toml），新增 759 行 / 删除 689 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
       "theme": "交互与可控性"
     }
   ],
   "watch": {
-    "repo": "HKUDS/ViMax",
-    "url": "https://github.com/HKUDS/ViMax/commit/07ac8ff57b59458e841de308b7c3e9beb057f956",
+    "repo": "jub0t/Concat",
+    "url": "https://github.com/jub0t/Concat/commit/a5c81306f02ffb30ee0a1b247d61a4f963dbfe02",
     "date": "2026-12-11",
-    "text": "ViMax 在Python 后端 / 模型侧 + 配置与参数 + 测试提交了一次成块的结构性改动，主题集中在交互与可控性：Update media and test dependencies to address critical advisories",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +759 / -689。"
+    "text": "Concat 在主代码路径提交了一次成块的结构性改动，主题集中在功能演进：feat(library): effects, filters and transitions beyond the built-ins arrive from the Hub's library",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +1110 / -46。"
   },
   "scanned": 26,
-  "candidates": 71
+  "candidates": 67
 }
