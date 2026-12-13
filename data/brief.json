@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T14:06:01.038Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T12:22:31.234Z",
   "lede": {
-    "bold": "今天的开源信号集中在3 个方向：接口与集成、流水线与编排、交互与可控性",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：OpenMontage 推进了接口与集成；openshorts 推进了流水线与编排；ViMax 推进了交互与可控性。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在3 个方向：接口与集成、交互与可控性、功能演进",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：OpenMontage 推进了接口与集成；locally-uncensored 推进了交互与可控性；Concat 推进了功能演进。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
@@ -21,38 +21,38 @@
     },
     {
       "index": "02",
-      "repo": "mutonby/openshorts",
-      "owner": "mutonby",
-      "name": "openshorts",
-      "url": "https://github.com/mutonby/openshorts/commit/a599e9a34ae8973fe7d9210eff001d063e6bebad",
-      "date": "2026-12-10",
-      "headline": "openshorts 在文档 + Python 后端 / 模型侧 + 界面组件提交了一次成块的结构性改动，主题集中在流水线与编排：feat(mcp): send_feedback, so users' agents can report a missing, failing or confusing tool",
-      "approach": "技术方案：commit「feat(mcp): send_feedback, so users' agents can report a missing, failing or confusing tool」落在 CLAUDE.md、README.md、cloud/__init__.py、cloud/agent_feedback.py 等 11 个文件，改动量 +838 / -8，归类为「流水线与编排」。",
-      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 11 个文件（如 CLAUDE.md、README.md、cloud/__init__.py），新增 838 行 / 删除 8 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "流水线与编排"
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "owner": "PurpleDoubleD",
+      "name": "locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored/commit/32d6ef8350ae2bfa089fc0aa0f3deab69ad8dfda",
+      "date": "2026-12-12",
+      "headline": "locally-uncensored 在测试 + 前端 / 应用层 + 界面组件提交了一次成块的结构性改动，主题集中在交互与可控性：feat(chat): LU Cloud credits left in the prompt window (3.1.7)",
+      "approach": "技术方案：commit「feat(chat): LU Cloud credits left in the prompt window (3.1.7)」落在 e2e/credits-im-fenster.spec.ts、src/components/chat/ChatInput.tsx、src/components/chat/CloudCreditsLeft.tsx、src/components/chat/__tests__/credits-im-fenster.test.tsx 等 13 个文件，改动量 +875 / -16，归类为「交互与可控性」。",
+      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 13 个文件（如 e2e/credits-im-fenster.spec.ts、src/components/chat/ChatInput.tsx、src/components/chat/CloudCreditsLeft.tsx），新增 875 行 / 删除 16 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "交互与可控性"
     },
     {
       "index": "03",
-      "repo": "HKUDS/ViMax",
-      "owner": "HKUDS",
-      "name": "ViMax",
-      "url": "https://github.com/HKUDS/ViMax/commit/07ac8ff57b59458e841de308b7c3e9beb057f956",
+      "repo": "jub0t/Concat",
+      "owner": "jub0t",
+      "name": "Concat",
+      "url": "https://github.com/jub0t/Concat/commit/a5c81306f02ffb30ee0a1b247d61a4f963dbfe02",
       "date": "2026-12-11",
-      "headline": "ViMax 在Python 后端 / 模型侧 + 配置与参数 + 测试提交了一次成块的结构性改动，主题集中在交互与可控性：Update media and test dependencies to address critical advisories",
-      "approach": "技术方案：commit「Update media and test dependencies to address critical advisories」落在 agents/camera_image_generator.py、pipelines/script2video_pipeline.py、pyproject.toml、tests/test_hygiene_guards.py 等 11 个文件，改动量 +759 / -689，归类为「交互与可控性」。",
-      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 11 个文件（如 agents/camera_image_generator.py、pipelines/script2video_pipeline.py、pyproject.toml），新增 759 行 / 删除 689 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "交互与可控性"
+      "headline": "Concat 在主代码路径提交了一次成块的结构性改动，主题集中在功能演进：feat(library): effects, filters and transitions beyond the built-ins arrive from the Hub's library",
+      "approach": "技术方案：commit「feat(library): effects, filters and transitions beyond the built-ins arrive from the Hub's library」落在 src/crates/concat-cli/src/main.rs、src/crates/concat-effects/src/catalogue.rs、src/crates/concat-effects/src/lib.rs、src/crates/concat-host/src/account.rs 等 11 个文件，改动量 +1110 / -46，归类为「功能演进」。",
+      "why": "为什么重要：常规功能推进，反映项目仍在按路线图迭代。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 11 个文件（如 src/crates/concat-cli/src/main.rs、src/crates/concat-effects/src/catalogue.rs、src/crates/concat-effects/src/lib.rs），新增 1110 行 / 删除 46 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "功能演进"
     }
   ],
   "watch": {
-    "repo": "jub0t/Concat",
-    "url": "https://github.com/jub0t/Concat/commit/a5c81306f02ffb30ee0a1b247d61a4f963dbfe02",
-    "date": "2026-12-11",
-    "text": "Concat 在主代码路径提交了一次成块的结构性改动，主题集中在功能演进：feat(library): effects, filters and transitions beyond the built-ins arrive from the Hub's library",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +1110 / -46。"
+    "repo": "kaomei/stickman-video-director",
+    "url": "https://github.com/kaomei/stickman-video-director/commit/27317e65f3a95f4e1a997483374f5ac8abe384b2",
+    "date": "2026-12-13",
+    "text": "stickman-video-director 在文档 + 配置与参数 + Python 后端 / 模型侧提交了一次大规模重构级改动，主题集中在交互与可控性：chore: streamline root layout and organize localized READMEs under docs/i18n",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +329 / -1258。"
   },
   "scanned": 26,
-  "candidates": 67
+  "candidates": 46
 }
