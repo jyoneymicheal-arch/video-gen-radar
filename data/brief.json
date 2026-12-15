@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T13:07:52.901Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T18:56:23.868Z",
   "lede": {
-    "bold": "今天的开源信号集中在3 个方向：流水线与编排、交互与可控性、模型与推理链路",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：hyperframes 推进了流水线与编排；locally-uncensored 推进了交互与可控性；InvokeAI 推进了模型与推理链路。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在3 个方向：编辑与后期能力、模型与推理链路、功能演进",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：OpenCreator 推进了编辑与后期能力；OpenMontage 推进了模型与推理链路；InvokeAI 推进了功能演进。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "heygen-com/hyperframes",
-      "owner": "heygen-com",
-      "name": "hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes/commit/f3cf3dc210e4e1a250c553be995f83b8e7723a25",
-      "date": "2026-12-14",
-      "headline": "hyperframes 在配置与参数 + 文档 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在流水线与编排：feat(skills): add agent-wrapped, a community skill for a personal Wrapped film",
-      "approach": "技术方案：commit「feat(skills): add agent-wrapped, a community skill for a personal Wrapped film」落在 .oxlintrc.json、.prettierignore、CLAUDE.md、README.md 等 58 个文件，改动量 +2988 / -35，归类为「流水线与编排」。",
-      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 58 个文件（如 .oxlintrc.json、.prettierignore、CLAUDE.md），新增 2988 行 / 删除 35 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "流水线与编排"
+      "repo": "krillinai/OpenCreator",
+      "owner": "krillinai",
+      "name": "OpenCreator",
+      "url": "https://github.com/krillinai/OpenCreator/commit/3ffca1deb44bae7e6dcddf89277a420431f123bb",
+      "date": "2026-12-15",
+      "headline": "OpenCreator 在前端 / 应用层 + 测试 + 配置与参数提交了一次大规模重构级改动，主题集中在编辑与后期能力：Add subtitle-free dubbed video composition and fix live subtitle preview positioning",
+      "approach": "技术方案：commit「Add subtitle-free dubbed video composition and fix live subtitle preview positioning」落在 apps/daemon/src/creator/krillin/adapter.ts、apps/daemon/src/creator/krillin/cli-runner.ts、apps/daemon/src/creator/templates/video-translation-actions.ts、apps/daemon/src/creator/templates/video-translation.ts 等 63 个文件，改动量 +1781 / -109，归类为「编辑与后期能力」。",
+      "why": "为什么重要：编辑能力的颗粒度决定成品能否直接交付，而不是只停留在 demo 素材。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 63 个文件（如 apps/daemon/src/creator/krillin/adapter.ts、apps/daemon/src/creator/krillin/cli-runner.ts、apps/daemon/src/creator/templates/video-translation-actions.ts），新增 1781 行 / 删除 109 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "编辑与后期能力"
     },
     {
       "index": "02",
-      "repo": "PurpleDoubleD/locally-uncensored",
-      "owner": "PurpleDoubleD",
-      "name": "locally-uncensored",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored/commit/32d6ef8350ae2bfa089fc0aa0f3deab69ad8dfda",
-      "date": "2026-12-12",
-      "headline": "locally-uncensored 在测试 + 前端 / 应用层 + 界面组件提交了一次成块的结构性改动，主题集中在交互与可控性：feat(chat): LU Cloud credits left in the prompt window (3.1.7)",
-      "approach": "技术方案：commit「feat(chat): LU Cloud credits left in the prompt window (3.1.7)」落在 e2e/credits-im-fenster.spec.ts、src/components/chat/ChatInput.tsx、src/components/chat/CloudCreditsLeft.tsx、src/components/chat/__tests__/credits-im-fenster.test.tsx 等 13 个文件，改动量 +875 / -16，归类为「交互与可控性」。",
-      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 13 个文件（如 e2e/credits-im-fenster.spec.ts、src/components/chat/ChatInput.tsx、src/components/chat/CloudCreditsLeft.tsx），新增 875 行 / 删除 16 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "交互与可控性"
+      "repo": "OpenMontageInc/OpenMontage",
+      "owner": "OpenMontageInc",
+      "name": "OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage/commit/1ec7efc2f6c4a4c7a74f04a097defdc29235f87c",
+      "date": "2026-12-14",
+      "headline": "OpenMontage 在文档 + Python 后端 / 模型侧 + 测试提交了一次成块的结构性改动，主题集中在模型与推理链路：feat(graphics): add GPT Image 2.6 on fal",
+      "approach": "技术方案：commit「feat(graphics): add GPT Image 2.6 on fal」落在 .agents/skills/provider-model-refresh/SKILL.md、docs/PROVIDERS.md、tests/tools/test_gpt_image_2_6_fal.py、tools/graphics/openai_fal_image.py 等 5 个文件，改动量 +728 / -5，归类为「模型与推理链路」。",
+      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 5 个文件（如 .agents/skills/provider-model-refresh/SKILL.md、docs/PROVIDERS.md、tests/tools/test_gpt_image_2_6_fal.py），新增 728 行 / 删除 5 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "模型与推理链路"
     },
     {
       "index": "03",
       "repo": "invoke-ai/InvokeAI",
       "owner": "invoke-ai",
       "name": "InvokeAI",
-      "url": "https://github.com/invoke-ai/InvokeAI/commit/ae07d37a3563a2c2595a923abec5874d531f5447",
-      "date": "2026-12-14",
-      "headline": "InvokeAI 在文档 + Python 后端 / 模型侧 + 服务端接口提交了一次成块的结构性改动，主题集中在模型与推理链路：fix(lora): apply SDXL LoRAs that patch a layer in both key formats",
-      "approach": "技术方案：commit「fix(lora): apply SDXL LoRAs that patch a layer in both key formats」落在 docs/src/content/docs/Users Guide/03.Models/03.model-format-support.mdx、invokeai/backend/patches/layers/merged_layer_patch.py、invokeai/backend/patches/lora_conversions/lora_families.py、invokeai/backend/patches/lora_conversions/lycoris_flat_lora_conversion_utils.py 等 12 个文件，改动量 +955 / -70，归类为「模型与推理链路」。",
-      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 12 个文件（如 docs/src/content/docs/Users Guide/03.Models/03.model-format-support.mdx、invokeai/backend/patches/layers/merged_layer_patch.py、invokeai/backend/patches/lora_conversions/lora_families.py），新增 955 行 / 删除 70 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "模型与推理链路"
+      "url": "https://github.com/invoke-ai/InvokeAI/commit/42d523475f50df6ea210338ab9cbb8a21ffcfa3b",
+      "date": "2026-12-15",
+      "headline": "InvokeAI 在文档 + 配置与参数 + Python 后端 / 模型侧提交了一次成块的结构性改动，主题集中在功能演进：feat(face): use the MediaPipe Tasks FaceLandmarker on every platform",
+      "approach": "技术方案：commit「feat(face): use the MediaPipe Tasks FaceLandmarker on every platform」落在 docs/src/content/docs/Users Guide/08.Workflows/face-tools.mdx、docs/src/content/docs/de/Users Guide/08.Workflows/face-tools.mdx、docs/src/content/docs/de/start-here/system-requirements.mdx、docs/src/content/docs/es/Users Guide/08.Workflows/face-tools.mdx 等 20 个文件，改动量 +567 / -454，归类为「功能演进」。",
+      "why": "为什么重要：常规功能推进，反映项目仍在按路线图迭代。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 20 个文件（如 docs/src/content/docs/Users Guide/08.Workflows/face-tools.mdx、docs/src/content/docs/de/Users Guide/08.Workflows/face-tools.mdx、docs/src/content/docs/de/start-here/system-requirements.mdx），新增 567 行 / 删除 454 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "功能演进"
     }
   ],
   "watch": {
-    "repo": "Lake1059/FFmpegFreeUI",
-    "url": "https://github.com/Lake1059/FFmpegFreeUI/commit/9495c55ac15ab5859ad995ba4ff02ad94f937acc",
-    "date": "2026-12-13",
-    "text": "FFmpegFreeUI 在文档提交了一次成块的结构性改动，主题集中在流水线与编排：2026/12/13-1",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +1148 / -188。"
+    "repo": "openfilm/openfilm",
+    "url": "https://github.com/openfilm/openfilm/commit/c36dffb98d6d8a5aadb1f463af15a5d7d943c4b1",
+    "date": "2026-12-14",
+    "text": "openfilm 在文档 + 前端 / 应用层 + 配置与参数提交了一次成块的结构性改动，主题集中在编辑与后期能力：OpenFilm 0.5.7 with Windows export fixes, caption word art and skills in every project",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +956 / -291。"
   },
   "scanned": 26,
-  "candidates": 47
+  "candidates": 62
 }
