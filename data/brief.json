@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T05:06:55.503Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T04:34:13.034Z",
   "lede": {
-    "bold": "今天的开源信号集中在3 个方向：交互与可控性、编辑与后期能力、接口与集成",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：Concat 推进了交互与可控性；OpenCreator 推进了编辑与后期能力；huobao-drama 推进了接口与集成。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在2 个方向：接口与集成、编辑与后期能力",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：InvokeAI 推进了接口与集成；Concat 推进了编辑与后期能力；ViMax 推进了接口与集成。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "jub0t/Concat",
-      "owner": "jub0t",
-      "name": "Concat",
-      "url": "https://github.com/jub0t/Concat/commit/57b8b2b7eec618e29e21026dcccee0f16d9eeb0d",
-      "date": "2026-12-16",
-      "headline": "Concat 在配置与参数 + 界面组件提交了一次大规模重构级改动，主题集中在交互与可控性：feat(shorts): a short keeps the people in its picture",
-      "approach": "技术方案：commit「feat(shorts): a short keeps the people in its picture」落在 src/Cargo.lock、src/crates/concat-footage/Cargo.toml、src/crates/concat-footage/examples/look.rs、src/crates/concat-footage/src/lib.rs 等 40 个文件，改动量 +5630 / -9，归类为「交互与可控性」。",
-      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 40 个文件（如 src/Cargo.lock、src/crates/concat-footage/Cargo.toml、src/crates/concat-footage/examples/look.rs），新增 5630 行 / 删除 9 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "交互与可控性"
+      "repo": "invoke-ai/InvokeAI",
+      "owner": "invoke-ai",
+      "name": "InvokeAI",
+      "url": "https://github.com/invoke-ai/InvokeAI/commit/936e4e89d89abc9d0b19b503e32594d531a818c9",
+      "date": "2026-12-18",
+      "headline": "InvokeAI 在文档 + 服务端接口 + 配置与参数提交了一次大规模重构级改动，主题集中在接口与集成：feat(auth): sign in with a username, make email optional, and add a sign-in FAQ",
+      "approach": "技术方案：commit「feat(auth): sign in with a username, make email optional, and add a sign-in FAQ」落在 docs/src/content/docs/configuration/Multi-User Mode/admin-guide.mdx、docs/src/content/docs/configuration/Multi-User Mode/api-guide.mdx、docs/src/content/docs/configuration/Multi-User Mode/sign-in-faq.mdx、docs/src/content/docs/configuration/Multi-User Mode/user-guide.mdx 等 144 个文件，改动量 +3854 / -1155，归类为「接口与集成」。",
+      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 144 个文件（如 docs/src/content/docs/configuration/Multi-User Mode/admin-guide.mdx、docs/src/content/docs/configuration/Multi-User Mode/api-guide.mdx、docs/src/content/docs/configuration/Multi-User Mode/sign-in-faq.mdx），新增 3854 行 / 删除 1155 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "接口与集成"
     },
     {
       "index": "02",
-      "repo": "krillinai/OpenCreator",
-      "owner": "krillinai",
-      "name": "OpenCreator",
-      "url": "https://github.com/krillinai/OpenCreator/commit/3ffca1deb44bae7e6dcddf89277a420431f123bb",
-      "date": "2026-12-15",
-      "headline": "OpenCreator 在前端 / 应用层 + 测试 + 配置与参数提交了一次大规模重构级改动，主题集中在编辑与后期能力：Add subtitle-free dubbed video composition and fix live subtitle preview positioning",
-      "approach": "技术方案：commit「Add subtitle-free dubbed video composition and fix live subtitle preview positioning」落在 apps/daemon/src/creator/krillin/adapter.ts、apps/daemon/src/creator/krillin/cli-runner.ts、apps/daemon/src/creator/templates/video-translation-actions.ts、apps/daemon/src/creator/templates/video-translation.ts 等 63 个文件，改动量 +1781 / -109，归类为「编辑与后期能力」。",
+      "repo": "jub0t/Concat",
+      "owner": "jub0t",
+      "name": "Concat",
+      "url": "https://github.com/jub0t/Concat/commit/f72ae34f2b146faf9b1bd1d6e7d2269e3598f835",
+      "date": "2026-12-17",
+      "headline": "Concat 在服务端接口 + 测试 + 配置与参数提交了一次大规模重构级改动，主题集中在编辑与后期能力：feat(settings, captions): one size list that fits the screen, subtitle files in and out, a level for many sounds",
+      "approach": "技术方案：commit「feat(settings, captions): one size list that fits the screen, subtitle files in and out, a level for many sounds」落在 src/crates/concat-api/src/lib.rs、src/crates/concat-doc/src/commands/mod.rs、src/crates/concat-doc/tests/commands.rs、src/crates/concat-host/src/srt.rs 等 56 个文件，改动量 +1326 / -411，归类为「编辑与后期能力」。",
       "why": "为什么重要：编辑能力的颗粒度决定成品能否直接交付，而不是只停留在 demo 素材。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 63 个文件（如 apps/daemon/src/creator/krillin/adapter.ts、apps/daemon/src/creator/krillin/cli-runner.ts、apps/daemon/src/creator/templates/video-translation-actions.ts），新增 1781 行 / 删除 109 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 56 个文件（如 src/crates/concat-api/src/lib.rs、src/crates/concat-doc/src/commands/mod.rs、src/crates/concat-doc/tests/commands.rs），新增 1326 行 / 删除 411 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
       "theme": "编辑与后期能力"
     },
     {
       "index": "03",
-      "repo": "chatfire-AI/huobao-drama",
-      "owner": "chatfire-AI",
-      "name": "huobao-drama",
-      "url": "https://github.com/chatfire-AI/huobao-drama/commit/14a523296e79f37693d3e3b9364fa86ece97a5a0",
-      "date": "2026-12-16",
-      "headline": "huobao-drama 在前端 / 应用层 + 服务端接口 + 测试提交了一次成块的结构性改动，主题集中在接口与集成：feat(models): 新增 MiniMax-H3-Fire(默认视频)、HappyWan/Prime、Sand.ai MAGI-2 与 GPT-6.3 Astra 支持",
-      "approach": "技术方案：commit「feat(models): 新增 MiniMax-H3-Fire(默认视频)、HappyWan/Prime、Sand.ai MAGI-2 与 GPT-6.3 Astra 支持」落在 backend/src/routes/aiConfigs.ts、backend/src/routes/tasks.ts、backend/src/services/adapters/aliyun-wan-video.ts、backend/src/services/adapters/minimax-video.ts 等 18 个文件，改动量 +603 / -80，归类为「接口与集成」。",
+      "repo": "HKUDS/ViMax",
+      "owner": "HKUDS",
+      "name": "ViMax",
+      "url": "https://github.com/HKUDS/ViMax/commit/106296d4a75701cd61d243f7a5d757fb34b32902",
+      "date": "2026-12-17",
+      "headline": "ViMax 在文档 + Python 后端 / 模型侧 + 测试提交了一次大规模重构级改动，主题集中在接口与集成：Add Code to Video with Pi and local shot rendering",
+      "approach": "技术方案：commit「Add Code to Video with Pi and local shot rendering」落在 README_ZH.md、agent_runtime/experimental.py、agent_runtime/experimental_render.py、readme.md 等 26 个文件，改动量 +2715 / -94，归类为「接口与集成」。",
       "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 18 个文件（如 backend/src/routes/aiConfigs.ts、backend/src/routes/tasks.ts、backend/src/services/adapters/aliyun-wan-video.ts），新增 603 行 / 删除 80 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 26 个文件（如 README_ZH.md、agent_runtime/experimental.py、agent_runtime/experimental_render.py），新增 2715 行 / 删除 94 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
       "theme": "接口与集成"
     }
   ],
   "watch": {
-    "repo": "invoke-ai/InvokeAI",
-    "url": "https://github.com/invoke-ai/InvokeAI/commit/e7e76d61e564058a0fd96fd2c8940940c3d7ac18",
-    "date": "2026-12-16",
-    "text": "InvokeAI 在文档 + Python 后端 / 模型侧 + 服务端接口提交了一次成块的结构性改动，主题集中在模型与推理链路：fix(model-cache): avoid false load refusals and needless evictions on integrated CUDA",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +771 / -213。"
+    "repo": "doorlessai/stickman-video-director",
+    "url": "https://github.com/doorlessai/stickman-video-director/commit/4201b30d3ad3758c2a8ce9924267ffff18e961e0",
+    "date": "2026-12-17",
+    "text": "stickman-video-director 在文档 + 配置与参数 + Python 后端 / 模型侧提交了一次大规模重构级改动，主题集中在流水线与编排：feat: improve B1–B10 style consistency, captions and new-story workflows",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +5920 / -271。"
   },
   "scanned": 26,
-  "candidates": 63
+  "candidates": 70
 }
