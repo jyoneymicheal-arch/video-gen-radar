@@ -1,26 +1,13 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T04:34:13.034Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T04:27:47.406Z",
   "lede": {
-    "bold": "今天的开源信号集中在2 个方向：接口与集成、编辑与后期能力",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：InvokeAI 推进了接口与集成；Concat 推进了编辑与后期能力；ViMax 推进了接口与集成。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在3 个方向：编辑与后期能力、流水线与编排、接口与集成",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：Concat 推进了编辑与后期能力；Toonflow-app 推进了流水线与编排；openmotion 推进了接口与集成。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "invoke-ai/InvokeAI",
-      "owner": "invoke-ai",
-      "name": "InvokeAI",
-      "url": "https://github.com/invoke-ai/InvokeAI/commit/936e4e89d89abc9d0b19b503e32594d531a818c9",
-      "date": "2026-12-18",
-      "headline": "InvokeAI 在文档 + 服务端接口 + 配置与参数提交了一次大规模重构级改动，主题集中在接口与集成：feat(auth): sign in with a username, make email optional, and add a sign-in FAQ",
-      "approach": "技术方案：commit「feat(auth): sign in with a username, make email optional, and add a sign-in FAQ」落在 docs/src/content/docs/configuration/Multi-User Mode/admin-guide.mdx、docs/src/content/docs/configuration/Multi-User Mode/api-guide.mdx、docs/src/content/docs/configuration/Multi-User Mode/sign-in-faq.mdx、docs/src/content/docs/configuration/Multi-User Mode/user-guide.mdx 等 144 个文件，改动量 +3854 / -1155，归类为「接口与集成」。",
-      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 144 个文件（如 docs/src/content/docs/configuration/Multi-User Mode/admin-guide.mdx、docs/src/content/docs/configuration/Multi-User Mode/api-guide.mdx、docs/src/content/docs/configuration/Multi-User Mode/sign-in-faq.mdx），新增 3854 行 / 删除 1155 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "接口与集成"
-    },
-    {
-      "index": "02",
       "repo": "jub0t/Concat",
       "owner": "jub0t",
       "name": "Concat",
@@ -33,26 +20,39 @@
       "theme": "编辑与后期能力"
     },
     {
+      "index": "02",
+      "repo": "HBAI-Ltd/Toonflow-app",
+      "owner": "HBAI-Ltd",
+      "name": "Toonflow-app",
+      "url": "https://github.com/HBAI-Ltd/Toonflow-app/commit/47b627bd9c0a4248c06622b2cf2c5cafaa4b462c",
+      "date": "2026-12-18",
+      "headline": "Toonflow-app 在文档 + 前端 / 应用层 + 服务端接口提交了一次大规模重构级改动，主题集中在流水线与编排：支持团队项目批量导入和模型路由批量配置，完善生成报价、云存储同步与桌面体验，更新版本公告",
+      "approach": "技术方案：commit「支持团队项目批量导入和模型路由批量配置，完善生成报价、云存储同步与桌面体验，更新版本公告」落在 .agent/multiTenant.md、.agent/multiTenantContext.md、CONTRIBUTING.md、apps/desktop/src/index.ts 等 85 个文件，改动量 +1707 / -537，归类为「流水线与编排」。",
+      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 85 个文件（如 .agent/multiTenant.md、.agent/multiTenantContext.md、CONTRIBUTING.md），新增 1707 行 / 删除 537 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "流水线与编排"
+    },
+    {
       "index": "03",
-      "repo": "HKUDS/ViMax",
-      "owner": "HKUDS",
-      "name": "ViMax",
-      "url": "https://github.com/HKUDS/ViMax/commit/106296d4a75701cd61d243f7a5d757fb34b32902",
-      "date": "2026-12-17",
-      "headline": "ViMax 在文档 + Python 后端 / 模型侧 + 测试提交了一次大规模重构级改动，主题集中在接口与集成：Add Code to Video with Pi and local shot rendering",
-      "approach": "技术方案：commit「Add Code to Video with Pi and local shot rendering」落在 README_ZH.md、agent_runtime/experimental.py、agent_runtime/experimental_render.py、readme.md 等 26 个文件，改动量 +2715 / -94，归类为「接口与集成」。",
+      "repo": "nexu-io/openmotion",
+      "owner": "nexu-io",
+      "name": "openmotion",
+      "url": "https://github.com/nexu-io/openmotion/commit/056d8855a794922838407415eeeec470f2392a02",
+      "date": "2026-12-19",
+      "headline": "openmotion 在前端 / 应用层 + 服务端接口 + 测试提交了一次成块的结构性改动，主题集中在接口与集成：Support gateway-mounted Motion sign-in and desktop logout",
+      "approach": "技术方案：commit「Support gateway-mounted Motion sign-in and desktop logout」落在 src/auth/desktop-handoff.ts、src/auth/middleware.ts、src/auth/oidc.ts、src/auth/routes.ts 等 12 个文件，改动量 +841 / -140，归类为「接口与集成」。",
       "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 26 个文件（如 README_ZH.md、agent_runtime/experimental.py、agent_runtime/experimental_render.py），新增 2715 行 / 删除 94 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 12 个文件（如 src/auth/desktop-handoff.ts、src/auth/middleware.ts、src/auth/oidc.ts），新增 841 行 / 删除 140 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
       "theme": "接口与集成"
     }
   ],
   "watch": {
     "repo": "doorlessai/stickman-video-director",
-    "url": "https://github.com/doorlessai/stickman-video-director/commit/4201b30d3ad3758c2a8ce9924267ffff18e961e0",
-    "date": "2026-12-17",
-    "text": "stickman-video-director 在文档 + 配置与参数 + Python 后端 / 模型侧提交了一次大规模重构级改动，主题集中在流水线与编排：feat: improve B1–B10 style consistency, captions and new-story workflows",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +5920 / -271。"
+    "url": "https://github.com/doorlessai/stickman-video-director/commit/ce5dc9791ab2d139cf0c1084d76a65dd8c6ddd4a",
+    "date": "2026-12-18",
+    "text": "stickman-video-director 在文档 + 配置与参数 + 服务端接口提交了一次大规模重构级改动，主题集中在编辑与后期能力：feat: update APIMart image defaults and verify B1, B4 and B6 artwork",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +1519 / -225。"
   },
   "scanned": 26,
-  "candidates": 70
+  "candidates": 68
 }
