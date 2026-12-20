@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T04:27:47.406Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T04:10:54.816Z",
   "lede": {
-    "bold": "今天的开源信号集中在3 个方向：编辑与后期能力、流水线与编排、接口与集成",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：Concat 推进了编辑与后期能力；Toonflow-app 推进了流水线与编排；openmotion 推进了接口与集成。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在2 个方向：模型与推理链路、接口与集成",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：InvokeAI 推进了模型与推理链路；Toonflow-app 推进了模型与推理链路；openmotion 推进了接口与集成。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "jub0t/Concat",
-      "owner": "jub0t",
-      "name": "Concat",
-      "url": "https://github.com/jub0t/Concat/commit/f72ae34f2b146faf9b1bd1d6e7d2269e3598f835",
-      "date": "2026-12-17",
-      "headline": "Concat 在服务端接口 + 测试 + 配置与参数提交了一次大规模重构级改动，主题集中在编辑与后期能力：feat(settings, captions): one size list that fits the screen, subtitle files in and out, a level for many sounds",
-      "approach": "技术方案：commit「feat(settings, captions): one size list that fits the screen, subtitle files in and out, a level for many sounds」落在 src/crates/concat-api/src/lib.rs、src/crates/concat-doc/src/commands/mod.rs、src/crates/concat-doc/tests/commands.rs、src/crates/concat-host/src/srt.rs 等 56 个文件，改动量 +1326 / -411，归类为「编辑与后期能力」。",
-      "why": "为什么重要：编辑能力的颗粒度决定成品能否直接交付，而不是只停留在 demo 素材。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 56 个文件（如 src/crates/concat-api/src/lib.rs、src/crates/concat-doc/src/commands/mod.rs、src/crates/concat-doc/tests/commands.rs），新增 1326 行 / 删除 411 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "编辑与后期能力"
+      "repo": "invoke-ai/InvokeAI",
+      "owner": "invoke-ai",
+      "name": "InvokeAI",
+      "url": "https://github.com/invoke-ai/InvokeAI/commit/8adf6f21b26d5a4ef9f2eb53fcafe9e02bded5b3",
+      "date": "2026-12-19",
+      "headline": "InvokeAI 在文档 + Python 后端 / 模型侧 + 服务端接口提交了一次大规模重构级改动，主题集中在模型与推理链路：feat(models): serve single-file Qwen3-VL encoders as Text LLMs",
+      "approach": "技术方案：commit「feat(models): serve single-file Qwen3-VL encoders as Text LLMs」落在 docs/src/content/docs/Users Guide/03.Models/01.introduction.mdx、docs/src/content/docs/Users Guide/03.Models/03.model-format-support.mdx、docs/src/content/docs/Users Guide/03.Models/Local Models/krea-2.mdx、docs/src/content/docs/Users Guide/04.Image Generation/prompt-tools.md 等 23 个文件，改动量 +1555 / -68，归类为「模型与推理链路」。",
+      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 23 个文件（如 docs/src/content/docs/Users Guide/03.Models/01.introduction.mdx、docs/src/content/docs/Users Guide/03.Models/03.model-format-support.mdx、docs/src/content/docs/Users Guide/03.Models/Local Models/krea-2.mdx），新增 1555 行 / 删除 68 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "模型与推理链路"
     },
     {
       "index": "02",
       "repo": "HBAI-Ltd/Toonflow-app",
       "owner": "HBAI-Ltd",
       "name": "Toonflow-app",
-      "url": "https://github.com/HBAI-Ltd/Toonflow-app/commit/47b627bd9c0a4248c06622b2cf2c5cafaa4b462c",
-      "date": "2026-12-18",
-      "headline": "Toonflow-app 在文档 + 前端 / 应用层 + 服务端接口提交了一次大规模重构级改动，主题集中在流水线与编排：支持团队项目批量导入和模型路由批量配置，完善生成报价、云存储同步与桌面体验，更新版本公告",
-      "approach": "技术方案：commit「支持团队项目批量导入和模型路由批量配置，完善生成报价、云存储同步与桌面体验，更新版本公告」落在 .agent/multiTenant.md、.agent/multiTenantContext.md、CONTRIBUTING.md、apps/desktop/src/index.ts 等 85 个文件，改动量 +1707 / -537，归类为「流水线与编排」。",
-      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 85 个文件（如 .agent/multiTenant.md、.agent/multiTenantContext.md、CONTRIBUTING.md），新增 1707 行 / 删除 537 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "流水线与编排"
+      "url": "https://github.com/HBAI-Ltd/Toonflow-app/commit/62ead0985d51f30c143b94ae0600bbf40c72d881",
+      "date": "2026-12-19",
+      "headline": "Toonflow-app 在文档 + 配置与参数 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在模型与推理链路：支持画布草稿恢复、团队媒体处理和站点后台更新，完善字幕识别、分屏与跨平台打包，更新版本公告",
+      "approach": "技术方案：commit「支持画布草稿恢复、团队媒体处理和站点后台更新，完善字幕识别、分屏与跨平台打包，更新版本公告」落在 .agent/multiTenant.md、.agent/multiTenantContext.md、.github/workflows/debug.yml、Dockerfile 等 137 个文件，改动量 +3815 / -983，归类为「模型与推理链路」。",
+      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 137 个文件（如 .agent/multiTenant.md、.agent/multiTenantContext.md、.github/workflows/debug.yml），新增 3815 行 / 删除 983 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "模型与推理链路"
     },
     {
       "index": "03",
@@ -54,5 +54,5 @@
     "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +1519 / -225。"
   },
   "scanned": 26,
-  "candidates": 68
+  "candidates": 59
 }
