@@ -1,39 +1,13 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T04:41:45.858Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T05:57:45.908Z",
   "lede": {
-    "bold": "今天的开源信号集中在2 个方向：模型与推理链路、流水线与编排",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：InvokeAI 推进了模型与推理链路；Toonflow-app 推进了模型与推理链路；explainer-video 推进了流水线与编排。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在3 个方向：流水线与编排、模型与推理链路、接口与集成",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：explainer-video 推进了流水线与编排；OpenCreator 推进了模型与推理链路；mediapipe 推进了接口与集成。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "invoke-ai/InvokeAI",
-      "owner": "invoke-ai",
-      "name": "InvokeAI",
-      "url": "https://github.com/invoke-ai/InvokeAI/commit/8adf6f21b26d5a4ef9f2eb53fcafe9e02bded5b3",
-      "date": "2026-12-19",
-      "headline": "InvokeAI 在文档 + Python 后端 / 模型侧 + 服务端接口提交了一次大规模重构级改动，主题集中在模型与推理链路：feat(models): serve single-file Qwen3-VL encoders as Text LLMs",
-      "approach": "技术方案：commit「feat(models): serve single-file Qwen3-VL encoders as Text LLMs」落在 docs/src/content/docs/Users Guide/03.Models/01.introduction.mdx、docs/src/content/docs/Users Guide/03.Models/03.model-format-support.mdx、docs/src/content/docs/Users Guide/03.Models/Local Models/krea-2.mdx、docs/src/content/docs/Users Guide/04.Image Generation/prompt-tools.md 等 23 个文件，改动量 +1555 / -68，归类为「模型与推理链路」。",
-      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 23 个文件（如 docs/src/content/docs/Users Guide/03.Models/01.introduction.mdx、docs/src/content/docs/Users Guide/03.Models/03.model-format-support.mdx、docs/src/content/docs/Users Guide/03.Models/Local Models/krea-2.mdx），新增 1555 行 / 删除 68 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "模型与推理链路"
-    },
-    {
-      "index": "02",
-      "repo": "HBAI-Ltd/Toonflow-app",
-      "owner": "HBAI-Ltd",
-      "name": "Toonflow-app",
-      "url": "https://github.com/HBAI-Ltd/Toonflow-app/commit/62ead0985d51f30c143b94ae0600bbf40c72d881",
-      "date": "2026-12-19",
-      "headline": "Toonflow-app 在文档 + 配置与参数 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在模型与推理链路：支持画布草稿恢复、团队媒体处理和站点后台更新，完善字幕识别、分屏与跨平台打包，更新版本公告",
-      "approach": "技术方案：commit「支持画布草稿恢复、团队媒体处理和站点后台更新，完善字幕识别、分屏与跨平台打包，更新版本公告」落在 .agent/multiTenant.md、.agent/multiTenantContext.md、.github/workflows/debug.yml、Dockerfile 等 137 个文件，改动量 +3815 / -983，归类为「模型与推理链路」。",
-      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 137 个文件（如 .agent/multiTenant.md、.agent/multiTenantContext.md、.github/workflows/debug.yml），新增 3815 行 / 删除 983 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "模型与推理链路"
-    },
-    {
-      "index": "03",
       "repo": "doorlessai/explainer-video",
       "owner": "doorlessai",
       "name": "explainer-video",
@@ -44,15 +18,41 @@
       "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
       "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 300 个文件（如 core/scripts/build-gallery.mjs、docs/CHANGELOG.md、docs/index.html），新增 5337 行 / 删除 16 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
       "theme": "流水线与编排"
+    },
+    {
+      "index": "02",
+      "repo": "krillinai/OpenCreator",
+      "owner": "krillinai",
+      "name": "OpenCreator",
+      "url": "https://github.com/krillinai/OpenCreator/commit/2474409ebe9f09ce8e7ac4290e9c647422a58904",
+      "date": "2026-12-22",
+      "headline": "OpenCreator 在前端 / 应用层 + 服务端接口 + 测试提交了一次成块的结构性改动，主题集中在模型与推理链路：Add video translation model setup guidance and conversion funnel telemetry",
+      "approach": "技术方案：commit「Add video translation model setup guidance and conversion funnel telemetry」落在 apps/daemon/src/api/routes.creator.ts、apps/daemon/src/creator/preflight.ts、apps/daemon/src/creator/templates/video-translation-actions.ts、apps/daemon/src/telemetry/creator.ts 等 17 个文件，改动量 +610 / -104，归类为「模型与推理链路」。",
+      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 17 个文件（如 apps/daemon/src/api/routes.creator.ts、apps/daemon/src/creator/preflight.ts、apps/daemon/src/creator/templates/video-translation-actions.ts），新增 610 行 / 删除 104 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "模型与推理链路"
+    },
+    {
+      "index": "03",
+      "repo": "google-ai-edge/mediapipe",
+      "owner": "google-ai-edge",
+      "name": "mediapipe",
+      "url": "https://github.com/google-ai-edge/mediapipe/commit/f037cb31330c93e59451e264a1dd61d352e15508",
+      "date": "2026-12-22",
+      "headline": "mediapipe 在底层内核 / 算子提交了一次大规模重构级改动，主题集中在接口与集成：Migrate MediaPipe vision custom ops (`MaxPoolingWithArgmax2D`, `MaxUnpooling2D`, `Convolution2DTransposeBias`, `TransformTensorBilinear`, `TransformLandmarks`, `Landmarks2TransformMatrix`, and `FusedBatchNormV3`) to ABI-stable `TfLiteOperator` and the `TfLiteOpaque*` C API.",
+      "approach": "技术方案：commit「Migrate MediaPipe vision custom ops (`MaxPoolingWithArgmax2D`, `MaxUnpooling2D`, `Convolution2DTransposeBias`, `TransformTensorBilinear`, `TransformLandmarks`, `Landmarks2TransformMatrix`, and `FusedBatchNormV3`) to ABI-stable `TfLiteOperator` and the `TfLiteOpaque*` C API.」落在 mediapipe/tasks/cc/vision/custom_ops/BUILD、mediapipe/tasks/cc/vision/custom_ops/fused_batch_norm.cc、mediapipe/tasks/cc/vision/custom_ops/fused_batch_norm_test.cc、mediapipe/util/tflite/operations/BUILD 等 16 个文件，改动量 +1786 / -657，归类为「接口与集成」。",
+      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 16 个文件（如 mediapipe/tasks/cc/vision/custom_ops/BUILD、mediapipe/tasks/cc/vision/custom_ops/fused_batch_norm.cc、mediapipe/tasks/cc/vision/custom_ops/fused_batch_norm_test.cc），新增 1786 行 / 删除 657 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "接口与集成"
     }
   ],
   "watch": {
-    "repo": "kangarooking/cangjie-skill",
-    "url": "https://github.com/kangarooking/cangjie-skill/commit/9ebc23b8733eca03b62d61e455a0dd1493828d1c",
-    "date": "2026-12-20",
-    "text": "cangjie-skill 在界面组件 + 配置与参数 + 文档提交了一次大规模重构级改动，主题集中在功能演进：feat(website): launch interactive Cangjie site with verified WeChat contact and community codes",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +8586 / -544。"
+    "repo": "huggingface/diffusers",
+    "url": "https://github.com/huggingface/diffusers/commit/64e6f041ea6a5927fe0ad9655cdbd189585af8c8",
+    "date": "2026-12-21",
+    "text": "diffusers 在文档 + 服务端接口 + Python 后端 / 模型侧提交了一次大规模重构级改动，主题集中在模型与推理链路：[core] deprecate xformer methods.",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +173 / -1355。"
   },
   "scanned": 26,
-  "candidates": 48
+  "candidates": 42
 }
