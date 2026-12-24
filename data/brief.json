@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T05:19:02.411Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:24:34.105Z",
   "lede": {
-    "bold": "今天的开源信号集中在2 个方向：交互与可控性、模型与推理链路",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：openshorts 推进了交互与可控性；OpenCreator 推进了模型与推理链路；diffusers 推进了模型与推理链路。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在2 个方向：交互与可控性、流水线与编排",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：InvokeAI 推进了交互与可控性；OpenCreator 推进了流水线与编排；openfilm 推进了流水线与编排。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "mutonby/openshorts",
-      "owner": "mutonby",
-      "name": "openshorts",
-      "url": "https://github.com/mutonby/openshorts/commit/667544bdd029b4a8c29e9de4a0a4e47a60ec055a",
-      "date": "2026-12-22",
-      "headline": "openshorts 在Python 后端 / 模型侧 + 界面组件 + 前端 / 应用层提交了一次成块的结构性改动，主题集中在交互与可控性：feat(affiliates): affiliate programme page and referral tracking",
-      "approach": "技术方案：commit「feat(affiliates): affiliate programme page and referral tracking」落在 .env.example、cloud/__init__.py、cloud/account.py、cloud/affiliates.py 等 27 个文件，改动量 +824 / -20，归类为「交互与可控性」。",
+      "repo": "invoke-ai/InvokeAI",
+      "owner": "invoke-ai",
+      "name": "InvokeAI",
+      "url": "https://github.com/invoke-ai/InvokeAI/commit/5283fc69b3e80fafeaf1ef01ad0a2ccd71a7bd6f",
+      "date": "2026-12-24",
+      "headline": "InvokeAI 在文档 + 配置与参数 + 测试提交了一次大规模重构级改动，主题集中在交互与可控性：refactor(frontend)!: remove the legacy UI and serve a single web app",
+      "approach": "技术方案：commit「refactor(frontend)!: remove the legacy UI and serve a single web app」落在 .agents/evaluation.md、.github/AGENTS.md、.github/CODEOWNERS、.github/actions/install-frontend-deps/action.yml 等 300 个文件，改动量 +492 / -261328，归类为「交互与可控性」。",
       "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 27 个文件（如 .env.example、cloud/__init__.py、cloud/account.py），新增 824 行 / 删除 20 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 300 个文件（如 .agents/evaluation.md、.github/AGENTS.md、.github/CODEOWNERS），新增 492 行 / 删除 261328 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
       "theme": "交互与可控性"
     },
     {
@@ -24,35 +24,35 @@
       "repo": "krillinai/OpenCreator",
       "owner": "krillinai",
       "name": "OpenCreator",
-      "url": "https://github.com/krillinai/OpenCreator/commit/2474409ebe9f09ce8e7ac4290e9c647422a58904",
-      "date": "2026-12-22",
-      "headline": "OpenCreator 在前端 / 应用层 + 服务端接口 + 测试提交了一次成块的结构性改动，主题集中在模型与推理链路：Add video translation model setup guidance and conversion funnel telemetry",
-      "approach": "技术方案：commit「Add video translation model setup guidance and conversion funnel telemetry」落在 apps/daemon/src/api/routes.creator.ts、apps/daemon/src/creator/preflight.ts、apps/daemon/src/creator/templates/video-translation-actions.ts、apps/daemon/src/telemetry/creator.ts 等 17 个文件，改动量 +610 / -104，归类为「模型与推理链路」。",
-      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 17 个文件（如 apps/daemon/src/api/routes.creator.ts、apps/daemon/src/creator/preflight.ts、apps/daemon/src/creator/templates/video-translation-actions.ts），新增 610 行 / 删除 104 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "模型与推理链路"
+      "url": "https://github.com/krillinai/OpenCreator/commit/e4b9f888ddccf895495e17e8e0439ee278be9f80",
+      "date": "2026-12-23",
+      "headline": "OpenCreator 在配置与参数 + 测试 + 前端 / 应用层提交了一次成块的结构性改动，主题集中在流水线与编排：Harden CI audit, notarization retries, sidebar i18n, and offline CLI smoke check",
+      "approach": "技术方案：commit「Harden CI audit, notarization retries, sidebar i18n, and offline CLI smoke check」落在 .github/workflows/ci.yml、.github/workflows/desktop-release.yml、apps/desktop/scripts/apple-notarization.mjs、apps/desktop/scripts/creator-runtime-smoke.mjs 等 58 个文件，改动量 +1055 / -38，归类为「流水线与编排」。",
+      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 58 个文件（如 .github/workflows/ci.yml、.github/workflows/desktop-release.yml、apps/desktop/scripts/apple-notarization.mjs），新增 1055 行 / 删除 38 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "流水线与编排"
     },
     {
       "index": "03",
-      "repo": "huggingface/diffusers",
-      "owner": "huggingface",
-      "name": "diffusers",
-      "url": "https://github.com/huggingface/diffusers/commit/64e6f041ea6a5927fe0ad9655cdbd189585af8c8",
-      "date": "2026-12-21",
-      "headline": "diffusers 在文档 + 服务端接口 + Python 后端 / 模型侧提交了一次大规模重构级改动，主题集中在模型与推理链路：[core] deprecate xformer methods.",
-      "approach": "技术方案：commit「[core] deprecate xformer methods.」落在 docs/README.md、docs/source/en/api/pipelines/controlnet.md、docs/source/en/api/pipelines/kandinsky.md、docs/source/en/api/pipelines/stable_diffusion/adapter.md 等 104 个文件，改动量 +173 / -1355，归类为「模型与推理链路」。",
-      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 104 个文件（如 docs/README.md、docs/source/en/api/pipelines/controlnet.md、docs/source/en/api/pipelines/kandinsky.md），新增 173 行 / 删除 1355 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "模型与推理链路"
+      "repo": "openfilm/openfilm",
+      "owner": "openfilm",
+      "name": "openfilm",
+      "url": "https://github.com/openfilm/openfilm/commit/fe34b2b53d6e9270b1d7e9624519cbe4827a0505",
+      "date": "2026-12-23",
+      "headline": "openfilm 在文档 + 服务端接口 + 前端 / 应用层提交了一次成块的结构性改动，主题集中在流水线与编排：Canvas: save to Library from context menu and agent command",
+      "approach": "技术方案：commit「Canvas: save to Library from context menu and agent command」落在 .changeset/canvas-save-library-agent.md、packages/openfilm/studio/server/saved.mjs、packages/openfilm/studio/server/server.mjs、packages/openfilm/studio/ui/src/lib/library-places.ts 等 22 个文件，改动量 +1059 / -28，归类为「流水线与编排」。",
+      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 22 个文件（如 .changeset/canvas-save-library-agent.md、packages/openfilm/studio/server/saved.mjs、packages/openfilm/studio/server/server.mjs），新增 1059 行 / 删除 28 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "流水线与编排"
     }
   ],
   "watch": {
-    "repo": "google-ai-edge/mediapipe",
-    "url": "https://github.com/google-ai-edge/mediapipe/commit/755da8d847028250ac9145d9f3841f511b447fab",
-    "date": "2026-12-22",
-    "text": "mediapipe 在测试提交了一次大规模重构级改动，主题集中在功能演进：Add decoupled Android and Apple DrawingUtils for MediaPipe Vision Tasks.",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +4239 / -0。"
+    "repo": "getopenscreen/openscreen",
+    "url": "https://github.com/getopenscreen/openscreen/commit/4114c673c83ed5116925ca28986dfd816ccfdabc",
+    "date": "2026-12-23",
+    "text": "openscreen 在文档 + 测试 + 配置与参数提交了一次大规模重构级改动，主题集中在功能演进：feat(qa): add Refract v2 SSOT starter pack, golden timecode fixture generator, and Rusuban Cloud RC gate",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +2822 / -0。"
   },
   "scanned": 26,
-  "candidates": 44
+  "candidates": 57
 }
