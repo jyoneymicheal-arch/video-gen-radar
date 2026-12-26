@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T05:08:04.459Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:05:53.535Z",
   "lede": {
-    "bold": "今天的开源信号集中在2 个方向：编辑与后期能力、流水线与编排",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：InvokeAI 推进了编辑与后期能力；hyperframes 推进了流水线与编排；OpenCreator 推进了流水线与编排。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在2 个方向：编辑与后期能力、交互与可控性",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：InvokeAI 推进了编辑与后期能力；OpenCreator 推进了交互与可控性；ViMax 推进了交互与可控性。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
@@ -21,38 +21,38 @@
     },
     {
       "index": "02",
-      "repo": "heygen-com/hyperframes",
-      "owner": "heygen-com",
-      "name": "hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes/commit/c2820b949c9d7883ad145b62c7b65fdf6f715c2f",
-      "date": "2026-12-25",
-      "headline": "hyperframes 在前端 / 应用层 + 服务端接口 + 测试提交了一次大规模重构级改动，主题集中在流水线与编排：feat(studio-server): a history claim can be held as one whole step while other files change",
-      "approach": "技术方案：commit「feat(studio-server): a history claim can be held as one whole step while other files change」落在 packages/studio-server/src/helpers/fileVersion.ts、packages/studio-server/src/history/historyLog.test.ts、packages/studio-server/src/history/historyLog.ts、packages/studio-server/src/history/projectHistory.lateClaims.test.ts 等 7 个文件，改动量 +1471 / -64，归类为「流水线与编排」。",
-      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 7 个文件（如 packages/studio-server/src/helpers/fileVersion.ts、packages/studio-server/src/history/historyLog.test.ts、packages/studio-server/src/history/historyLog.ts），新增 1471 行 / 删除 64 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "流水线与编排"
-    },
-    {
-      "index": "03",
       "repo": "krillinai/OpenCreator",
       "owner": "krillinai",
       "name": "OpenCreator",
-      "url": "https://github.com/krillinai/OpenCreator/commit/e4b9f888ddccf895495e17e8e0439ee278be9f80",
-      "date": "2026-12-23",
-      "headline": "OpenCreator 在配置与参数 + 测试 + 前端 / 应用层提交了一次成块的结构性改动，主题集中在流水线与编排：Harden CI audit, notarization retries, sidebar i18n, and offline CLI smoke check",
-      "approach": "技术方案：commit「Harden CI audit, notarization retries, sidebar i18n, and offline CLI smoke check」落在 .github/workflows/ci.yml、.github/workflows/desktop-release.yml、apps/desktop/scripts/apple-notarization.mjs、apps/desktop/scripts/creator-runtime-smoke.mjs 等 58 个文件，改动量 +1055 / -38，归类为「流水线与编排」。",
-      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 58 个文件（如 .github/workflows/ci.yml、.github/workflows/desktop-release.yml、apps/desktop/scripts/apple-notarization.mjs），新增 1055 行 / 删除 38 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "流水线与编排"
+      "url": "https://github.com/krillinai/OpenCreator/commit/4821e32d23bc05eab1d2998e1377ac44f15a6b7d",
+      "date": "2026-12-24",
+      "headline": "OpenCreator 在界面组件 + 测试 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在交互与可控性：feat(web): add translation setup card, #286 same-language UX, legacy version guard, and inline failure recovery",
+      "approach": "技术方案：commit「feat(web): add translation setup card, #286 same-language UX, legacy version guard, and inline failure recovery」落在 apps/web/e2e/video-translation-failure-view.spec.ts、apps/web/src/app/AppController.tsx、apps/web/src/features/dashboard/DashboardPage.tsx、apps/web/src/features/dashboard/TranslationFailureInlineRecovery.tsx 等 12 个文件，改动量 +1585 / -46，归类为「交互与可控性」。",
+      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 12 个文件（如 apps/web/e2e/video-translation-failure-view.spec.ts、apps/web/src/app/AppController.tsx、apps/web/src/features/dashboard/DashboardPage.tsx），新增 1585 行 / 删除 46 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "交互与可控性"
+    },
+    {
+      "index": "03",
+      "repo": "HKUDS/ViMax",
+      "owner": "HKUDS",
+      "name": "ViMax",
+      "url": "https://github.com/HKUDS/ViMax/commit/7a567cb8e56a3b8c051b87a9081bc4e166db5909",
+      "date": "2026-12-24",
+      "headline": "ViMax 在文档 + Python 后端 / 模型侧 + 配置与参数提交了一次大规模重构级改动，主题集中在交互与可控性：Expand Adaptive Mode tools and separate Web UI projects by mode",
+      "approach": "技术方案：commit「Expand Adaptive Mode tools and separate Web UI projects by mode」落在 README_ZH.md、agent_runtime/adaptive.py、agent_runtime/adaptive_images.py、agent_runtime/adaptive_media.py 等 42 个文件，改动量 +1981 / -538，归类为「交互与可控性」。",
+      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 42 个文件（如 README_ZH.md、agent_runtime/adaptive.py、agent_runtime/adaptive_images.py），新增 1981 行 / 删除 538 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "交互与可控性"
     }
   ],
   "watch": {
-    "repo": "HKUDS/ViMax",
-    "url": "https://github.com/HKUDS/ViMax/commit/7a567cb8e56a3b8c051b87a9081bc4e166db5909",
-    "date": "2026-12-24",
-    "text": "ViMax 在文档 + Python 后端 / 模型侧 + 配置与参数提交了一次大规模重构级改动，主题集中在交互与可控性：Expand Adaptive Mode tools and separate Web UI projects by mode",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +1981 / -538。"
+    "repo": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes/commit/40489f75fcd4aef09de9ba39519c5901d59d2bd9",
+    "date": "2026-12-26",
+    "text": "hyperframes 在前端 / 应用层 + 配置与参数 + 测试提交了一次成块的结构性改动，主题集中在性能与资源占用：perf(producer): a long film is written once after its last frame, not three times",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +692 / -120。"
   },
   "scanned": 26,
-  "candidates": 65
+  "candidates": 60
 }
