@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T04:53:38.680Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T05:22:08.527Z",
   "lede": {
-    "bold": "今天的开源信号集中在3 个方向：编辑与后期能力、交互与可控性、模型与推理链路",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：hyperframes 推进了编辑与后期能力；openfilm 推进了交互与可控性；vllm-omni 推进了模型与推理链路。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在3 个方向：接口与集成、编辑与后期能力、流水线与编排",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：OpenCreator 推进了接口与集成；openfilm 推进了编辑与后期能力；explainer-video 推进了流水线与编排。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "heygen-com/hyperframes",
-      "owner": "heygen-com",
-      "name": "hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes/commit/d66043bafb9c6fcb78c29b77477bca80781fb68b",
-      "date": "2026-12-27",
-      "headline": "hyperframes 在前端 / 应用层 + 测试提交了一次成块的结构性改动，主题集中在编辑与后期能力：fix(core): render the scene template selected in preview",
-      "approach": "技术方案：commit「fix(core): render the scene template selected in preview」落在 packages/core/src/compiler/compositionAssembly.ts、packages/core/src/compiler/htmlBundler.ts、packages/core/src/compiler/inlineSubCompositions.test.ts、packages/core/src/compiler/inlineSubCompositions.ts 等 15 个文件，改动量 +683 / -137，归类为「编辑与后期能力」。",
-      "why": "为什么重要：编辑能力的颗粒度决定成品能否直接交付，而不是只停留在 demo 素材。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 15 个文件（如 packages/core/src/compiler/compositionAssembly.ts、packages/core/src/compiler/htmlBundler.ts、packages/core/src/compiler/inlineSubCompositions.test.ts），新增 683 行 / 删除 137 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "编辑与后期能力"
+      "repo": "krillinai/OpenCreator",
+      "owner": "krillinai",
+      "name": "OpenCreator",
+      "url": "https://github.com/krillinai/OpenCreator/commit/5dc4f5ccbf4631ddbdbf21c921fd11ad85a75f48",
+      "date": "2026-12-26",
+      "headline": "OpenCreator 在前端 / 应用层 + 服务端接口 + 测试提交了一次大规模重构级改动，主题集中在接口与集成：feat(creator): add real-time URL validation, ASR preflight recovery, download auth recovery, and system proxy fallback",
+      "approach": "技术方案：commit「feat(creator): add real-time URL validation, ASR preflight recovery, download auth recovery, and system proxy fallback」落在 apps/daemon/src/api/server.ts、apps/daemon/src/creator/cover/executor.ts、apps/daemon/src/creator/download/executor.ts、apps/daemon/src/creator/templates/video-translation-actions.ts 等 62 个文件，改动量 +1637 / -159，归类为「接口与集成」。",
+      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 62 个文件（如 apps/daemon/src/api/server.ts、apps/daemon/src/creator/cover/executor.ts、apps/daemon/src/creator/download/executor.ts），新增 1637 行 / 删除 159 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "接口与集成"
     },
     {
       "index": "02",
       "repo": "openfilm/openfilm",
       "owner": "openfilm",
       "name": "openfilm",
-      "url": "https://github.com/openfilm/openfilm/commit/2407c6a23380218858031daca49f53d9bbd66928",
-      "date": "2026-12-26",
-      "headline": "openfilm 在文档 + 界面组件 + 测试提交了一次大规模重构级改动，主题集中在交互与可控性：OpenFilm 0.6.0: the Create page, Tools, Assets, Screening and a captions command",
-      "approach": "技术方案：commit「OpenFilm 0.6.0: the Create page, Tools, Assets, Screening and a captions command」落在 .changeset/account-overview.md、.changeset/agent-account-refresh.md、.changeset/agent-diagnostic-folders.md、.changeset/agent-install-status.md 等 300 个文件，改动量 +48722 / -22537，归类为「交互与可控性」。",
-      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 300 个文件（如 .changeset/account-overview.md、.changeset/agent-account-refresh.md、.changeset/agent-diagnostic-folders.md），新增 48722 行 / 删除 22537 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "交互与可控性"
+      "url": "https://github.com/openfilm/openfilm/commit/77601e7a2dfde5bdbb9e1678631e458d65f25e9e",
+      "date": "2026-12-27",
+      "headline": "openfilm 在文档 + 测试 + 配置与参数提交了一次大规模重构级改动，主题集中在编辑与后期能力：Cut: remove tracked video objects locally and correct MKV and WebM frame sampling",
+      "approach": "技术方案：commit「Cut: remove tracked video objects locally and correct MKV and WebM frame sampling」落在 .changeset/local-video-erase.md、e2e/studio/local-erase.test.mjs、packages/openfilm/THIRD_PARTY_NOTICES.md、packages/openfilm/models/vision/README.md 等 24 个文件，改动量 +1752 / -107，归类为「编辑与后期能力」。",
+      "why": "为什么重要：编辑能力的颗粒度决定成品能否直接交付，而不是只停留在 demo 素材。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 24 个文件（如 .changeset/local-video-erase.md、e2e/studio/local-erase.test.mjs、packages/openfilm/THIRD_PARTY_NOTICES.md），新增 1752 行 / 删除 107 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "编辑与后期能力"
     },
     {
       "index": "03",
-      "repo": "vllm-project/vllm-omni",
-      "owner": "vllm-project",
-      "name": "vllm-omni",
-      "url": "https://github.com/vllm-project/vllm-omni/commit/cd5f5354fe4cdda988f4a86d0c0673054aafd341",
-      "date": "2026-12-27",
-      "headline": "vllm-omni 在文档 + Python 后端 / 模型侧 + 测试提交了一次大规模重构级改动，主题集中在模型与推理链路：[Frontend] Evaluate Full-Duplex-Bench v1.0, v1.5 and v2 realtime conversations",
-      "approach": "技术方案：commit「[Frontend] Evaluate Full-Duplex-Bench v1.0, v1.5 and v2 realtime conversations」落在 docs/cli/bench/serve.md、docs/configuration/environment_variables.md、tests/benchmarks/duplex/test_full_duplex_bench_cli.py、tests/benchmarks/duplex/test_full_duplex_bench_eval.py 等 24 个文件，改动量 +2372 / -42，归类为「模型与推理链路」。",
-      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 24 个文件（如 docs/cli/bench/serve.md、docs/configuration/environment_variables.md、tests/benchmarks/duplex/test_full_duplex_bench_cli.py），新增 2372 行 / 删除 42 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "模型与推理链路"
+      "repo": "doorlessai/explainer-video",
+      "owner": "doorlessai",
+      "name": "explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video/commit/9cf93f1ce0d86532c43e4e274904ff3981f35ec9",
+      "date": "2026-12-26",
+      "headline": "explainer-video 在主代码路径提交了一次成块的结构性改动，主题集中在流水线与编排：Publish bilingual Guides from the gallery footer and include them in site indexes",
+      "approach": "技术方案：commit「Publish bilingual Guides from the gallery footer and include them in site indexes」落在 core/scripts/build-gallery.mjs、docs/examples/twenty-cubes/index.html、docs/guide.css、docs/guide.js 等 13 个文件，改动量 +1063 / -1，归类为「流水线与编排」。",
+      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 13 个文件（如 core/scripts/build-gallery.mjs、docs/examples/twenty-cubes/index.html、docs/guide.css），新增 1063 行 / 删除 1 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "流水线与编排"
     }
   ],
   "watch": {
-    "repo": "doorlessai/explainer-video",
-    "url": "https://github.com/doorlessai/explainer-video/commit/9cf93f1ce0d86532c43e4e274904ff3981f35ec9",
-    "date": "2026-12-26",
-    "text": "explainer-video 在主代码路径提交了一次成块的结构性改动，主题集中在流水线与编排：Publish bilingual Guides from the gallery footer and include them in site indexes",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +1063 / -1。"
+    "repo": "storytold/filmcraft",
+    "url": "https://github.com/storytold/filmcraft/commit/e9a6de28f597ee4c9644ac5b76eb655e3cc5641c",
+    "date": "2026-12-28",
+    "text": "filmcraft 在测试 + 界面组件 + 文档提交了一次成块的结构性改动，主题集中在编辑与后期能力：Program monitor and lists: double clicks and requested clicks act on what they are on",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +634 / -62。"
   },
   "scanned": 26,
-  "candidates": 52
+  "candidates": 58
 }
