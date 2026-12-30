@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T06:26:04.887Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T05:32:20.538Z",
   "lede": {
-    "bold": "今天的开源信号集中在2 个方向：流水线与编排、功能演进",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：InvokeAI 推进了流水线与编排；openfilm 推进了流水线与编排；stickman-video-director 推进了功能演进。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在3 个方向：交互与可控性、编辑与后期能力、流水线与编排",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：Concat 推进了交互与可控性；popost 推进了编辑与后期能力；openfilm 推进了流水线与编排。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "invoke-ai/InvokeAI",
-      "owner": "invoke-ai",
-      "name": "InvokeAI",
-      "url": "https://github.com/invoke-ai/InvokeAI/commit/d92a1c559992fa1e79efeb952762223a26664bf7",
-      "date": "2026-12-29",
-      "headline": "InvokeAI 在文档 + 配置与参数 + Python 后端 / 模型侧提交了一次大规模重构级改动，主题集中在流水线与编排：feat(canvas): Layer and Tool panes, tool options, Select pixels, and Generate, gallery and workflow fixes",
-      "approach": "技术方案：commit「feat(canvas): Layer and Tool panes, tool options, Select pixels, and Generate, gallery and workflow fixes」落在 docs/src/content/docs/Users Guide/01.Workbench/02.hotkeys.mdx、docs/src/content/docs/Users Guide/02.Projects/introduction.mdx、docs/src/content/docs/Users Guide/03.Models/01.introduction.mdx、docs/src/content/docs/Users Guide/04.Image Generation/01.introduction.mdx 等 257 个文件，改动量 +5473 / -1359，归类为「流水线与编排」。",
-      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 257 个文件（如 docs/src/content/docs/Users Guide/01.Workbench/02.hotkeys.mdx、docs/src/content/docs/Users Guide/02.Projects/introduction.mdx、docs/src/content/docs/Users Guide/03.Models/01.introduction.mdx），新增 5473 行 / 删除 1359 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "流水线与编排"
+      "repo": "jub0t/Concat",
+      "owner": "jub0t",
+      "name": "Concat",
+      "url": "https://github.com/jub0t/Concat/commit/88fbda887f9ebb941b02dd444c152660d9c108fe",
+      "date": "2026-12-30",
+      "headline": "Concat 在配置与参数 + 界面组件提交了一次成块的结构性改动，主题集中在交互与可控性：feat(update): a newer version is offered as Concat starts",
+      "approach": "技术方案：commit「feat(update): a newer version is offered as Concat starts」落在 src/crates/concat-host/src/updates.rs、src/crates/concat/locales/ar.json、src/crates/concat/locales/az.json、src/crates/concat/locales/bn.json 等 41 个文件，改动量 +958 / -42，归类为「交互与可控性」。",
+      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 41 个文件（如 src/crates/concat-host/src/updates.rs、src/crates/concat/locales/ar.json、src/crates/concat/locales/az.json），新增 958 行 / 删除 42 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "交互与可控性"
     },
     {
       "index": "02",
-      "repo": "openfilm/openfilm",
-      "owner": "openfilm",
-      "name": "openfilm",
-      "url": "https://github.com/openfilm/openfilm/commit/9aa0ce60984eb71d0b26880337ac8d2018a6f3c5",
+      "repo": "PopostAI/popost",
+      "owner": "PopostAI",
+      "name": "popost",
+      "url": "https://github.com/PopostAI/popost/commit/68ee28b70b088bc4fded7a58df4033fb208fd712",
       "date": "2026-12-29",
-      "headline": "openfilm 在文档 + 配置与参数 + 测试提交了一次大规模重构级改动，主题集中在流水线与编排：Complete historical editor notices and verify license delivery in desktop and npm builds",
-      "approach": "技术方案：commit「Complete historical editor notices and verify license delivery in desktop and npm builds」落在 .changeset/verify-distributed-notices.md、.github/workflows/desktop.yml、CONTRIBUTING.md、README.md 等 29 个文件，改动量 +2774 / -73，归类为「流水线与编排」。",
-      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 29 个文件（如 .changeset/verify-distributed-notices.md、.github/workflows/desktop.yml、CONTRIBUTING.md），新增 2774 行 / 删除 73 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "流水线与编排"
+      "headline": "popost 在文档 + 前端 / 应用层 + 测试提交了一次成块的结构性改动，主题集中在编辑与后期能力：feat(video): a speaker of several clips has one designed voice before any clip is made",
+      "approach": "技术方案：commit「feat(video): a speaker of several clips has one designed voice before any clip is made」落在 docs/video/DEVELOPMENT.md、docs/video/DEVELOPMENT.zh.md、skills/popost/SOURCE-MANIFEST.sha256、skills/popost/references/execution-contract.md 等 24 个文件，改动量 +494 / -360，归类为「编辑与后期能力」。",
+      "why": "为什么重要：编辑能力的颗粒度决定成品能否直接交付，而不是只停留在 demo 素材。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 24 个文件（如 docs/video/DEVELOPMENT.md、docs/video/DEVELOPMENT.zh.md、skills/popost/SOURCE-MANIFEST.sha256），新增 494 行 / 删除 360 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "编辑与后期能力"
     },
     {
       "index": "03",
-      "repo": "doorlessai/stickman-video-director",
-      "owner": "doorlessai",
-      "name": "stickman-video-director",
-      "url": "https://github.com/doorlessai/stickman-video-director/commit/24974e0b9cfc6e7c136b93c3ca128e6b8fa60119",
-      "date": "2026-12-28",
-      "headline": "stickman-video-director 在Python 后端 / 模型侧 + 测试提交了一次大规模重构级改动，主题集中在功能演进：Add the video gallery, thumbnail browser and standalone getting-started guide",
-      "approach": "技术方案：commit「Add the video gallery, thumbnail browser and standalone getting-started guide」落在 docs/site/gallery/A1.jpg、docs/site/gallery/A10.jpg、docs/site/gallery/A2.jpg、docs/site/gallery/A3.jpg 等 27 个文件，改动量 +6662 / -0，归类为「功能演进」。",
-      "why": "为什么重要：常规功能推进，反映项目仍在按路线图迭代。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 27 个文件（如 docs/site/gallery/A1.jpg、docs/site/gallery/A10.jpg、docs/site/gallery/A2.jpg），新增 6662 行 / 删除 0 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "功能演进"
+      "repo": "openfilm/openfilm",
+      "owner": "openfilm",
+      "name": "openfilm",
+      "url": "https://github.com/openfilm/openfilm/commit/7896cfae29805a565b3de1f983b19e19502f26f9",
+      "date": "2026-12-30",
+      "headline": "openfilm 在文档 + 测试 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在流水线与编排：Studio and Desktop: organize Assets and Tools, save to boards and simplify agent setup",
+      "approach": "技术方案：commit「Studio and Desktop: organize Assets and Tools, save to boards and simplify agent setup」落在 .changeset/desktop-editing-and-tools.md、apps/desktop/bench/social.test.mjs、apps/desktop/chat/src/App.tsx、apps/desktop/chat/src/components/AddSkill.tsx 等 209 个文件，改动量 +6618 / -4181，归类为「流水线与编排」。",
+      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 209 个文件（如 .changeset/desktop-editing-and-tools.md、apps/desktop/bench/social.test.mjs、apps/desktop/chat/src/App.tsx），新增 6618 行 / 删除 4181 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "流水线与编排"
     }
   ],
   "watch": {
-    "repo": "doorlessai/explainer-video",
-    "url": "https://github.com/doorlessai/explainer-video/commit/342e7a0d4ec2924d45d6bac742a09133706b5198",
-    "date": "2026-12-28",
-    "text": "explainer-video 在主代码路径提交了一次成块的结构性改动，主题集中在流水线与编排：Expand bilingual explainer guides and separate the resource library",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +727 / -54。"
+    "repo": "shinyobjectz/raea",
+    "url": "https://github.com/shinyobjectz/raea/commit/3c00501d20cc837138acc47da160e276f2f65a61",
+    "date": "2026-12-30",
+    "text": "raea 在配置与参数 + 文档提交了一次大规模重构级改动，主题集中在编辑与后期能力：raea 0.3: Render Anything, written again",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +60470 / -2160280。"
   },
   "scanned": 26,
-  "candidates": 61
+  "candidates": 65
 }
