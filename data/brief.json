@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T05:32:20.538Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T05:34:18.182Z",
   "lede": {
-    "bold": "今天的开源信号集中在3 个方向：交互与可控性、编辑与后期能力、流水线与编排",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：Concat 推进了交互与可控性；popost 推进了编辑与后期能力；openfilm 推进了流水线与编排。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在模型与推理链路",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：Open-Generative-AI 推进了模型与推理链路；InvokeAI 推进了模型与推理链路；OpenCreator 推进了模型与推理链路。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "jub0t/Concat",
-      "owner": "jub0t",
-      "name": "Concat",
-      "url": "https://github.com/jub0t/Concat/commit/88fbda887f9ebb941b02dd444c152660d9c108fe",
+      "repo": "Anil-matcha/Open-Generative-AI",
+      "owner": "Anil-matcha",
+      "name": "Open-Generative-AI",
+      "url": "https://github.com/Anil-matcha/Open-Generative-AI/commit/fcf630c685e153a3e2cdc95a4c137ff24d0e77be",
       "date": "2026-12-30",
-      "headline": "Concat 在配置与参数 + 界面组件提交了一次成块的结构性改动，主题集中在交互与可控性：feat(update): a newer version is offered as Concat starts",
-      "approach": "技术方案：commit「feat(update): a newer version is offered as Concat starts」落在 src/crates/concat-host/src/updates.rs、src/crates/concat/locales/ar.json、src/crates/concat/locales/az.json、src/crates/concat/locales/bn.json 等 41 个文件，改动量 +958 / -42，归类为「交互与可控性」。",
-      "why": "为什么重要：把隐藏行为暴露成用户可见开关，是从\"能跑\"走向\"可控可信\"的关键一步。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 41 个文件（如 src/crates/concat-host/src/updates.rs、src/crates/concat/locales/ar.json、src/crates/concat/locales/az.json），新增 958 行 / 删除 42 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "交互与可控性"
+      "headline": "Open-Generative-AI 在界面组件 + 前端 / 应用层 + 配置与参数提交了一次成块的结构性改动，主题集中在模型与推理链路：Add header mega-menus, invert dark-mode logos, and fill missing video model preview URLs",
+      "approach": "技术方案：commit「Add header mega-menus, invert dark-mode logos, and fill missing video model preview URLs」落在 app/home.css、components/AppNavbar.js、components/StandaloneShell.js、lib/header-menus.js 等 12 个文件，改动量 +1340 / -79，归类为「模型与推理链路」。",
+      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 12 个文件（如 app/home.css、components/AppNavbar.js、components/StandaloneShell.js），新增 1340 行 / 删除 79 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "模型与推理链路"
     },
     {
       "index": "02",
-      "repo": "PopostAI/popost",
-      "owner": "PopostAI",
-      "name": "popost",
-      "url": "https://github.com/PopostAI/popost/commit/68ee28b70b088bc4fded7a58df4033fb208fd712",
-      "date": "2026-12-29",
-      "headline": "popost 在文档 + 前端 / 应用层 + 测试提交了一次成块的结构性改动，主题集中在编辑与后期能力：feat(video): a speaker of several clips has one designed voice before any clip is made",
-      "approach": "技术方案：commit「feat(video): a speaker of several clips has one designed voice before any clip is made」落在 docs/video/DEVELOPMENT.md、docs/video/DEVELOPMENT.zh.md、skills/popost/SOURCE-MANIFEST.sha256、skills/popost/references/execution-contract.md 等 24 个文件，改动量 +494 / -360，归类为「编辑与后期能力」。",
-      "why": "为什么重要：编辑能力的颗粒度决定成品能否直接交付，而不是只停留在 demo 素材。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 24 个文件（如 docs/video/DEVELOPMENT.md、docs/video/DEVELOPMENT.zh.md、skills/popost/SOURCE-MANIFEST.sha256），新增 494 行 / 删除 360 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "编辑与后期能力"
+      "repo": "invoke-ai/InvokeAI",
+      "owner": "invoke-ai",
+      "name": "InvokeAI",
+      "url": "https://github.com/invoke-ai/InvokeAI/commit/7fbd2787c30cc452b9af228742d61402530e5ec2",
+      "date": "2026-12-31",
+      "headline": "InvokeAI 在配置与参数 + 测试 + 文档提交了一次大规模重构级改动，主题集中在模型与推理链路：feat(models): separate weight storage from compute and save FP8, INT8 and NVFP4 copies",
+      "approach": "技术方案：commit「feat(models): separate weight storage from compute and save FP8, INT8 and NVFP4 copies」落在 .github/workflows/python-tests.yml、docs/src/content/docs/Users Guide/03.Models/01.introduction.mdx、docs/src/content/docs/Users Guide/03.Models/02.model-families.mdx、docs/src/content/docs/Users Guide/03.Models/03.model-format-support.mdx 等 300 个文件，改动量 +42928 / -2980，归类为「模型与推理链路」。",
+      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 300 个文件（如 .github/workflows/python-tests.yml、docs/src/content/docs/Users Guide/03.Models/01.introduction.mdx、docs/src/content/docs/Users Guide/03.Models/02.model-families.mdx），新增 42928 行 / 删除 2980 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "模型与推理链路"
     },
     {
       "index": "03",
-      "repo": "openfilm/openfilm",
-      "owner": "openfilm",
-      "name": "openfilm",
-      "url": "https://github.com/openfilm/openfilm/commit/7896cfae29805a565b3de1f983b19e19502f26f9",
-      "date": "2026-12-30",
-      "headline": "openfilm 在文档 + 测试 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在流水线与编排：Studio and Desktop: organize Assets and Tools, save to boards and simplify agent setup",
-      "approach": "技术方案：commit「Studio and Desktop: organize Assets and Tools, save to boards and simplify agent setup」落在 .changeset/desktop-editing-and-tools.md、apps/desktop/bench/social.test.mjs、apps/desktop/chat/src/App.tsx、apps/desktop/chat/src/components/AddSkill.tsx 等 209 个文件，改动量 +6618 / -4181，归类为「流水线与编排」。",
-      "why": "为什么重要：编排层改动意味着从\"单点能力\"往\"可复用生产流程\"演进。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 209 个文件（如 .changeset/desktop-editing-and-tools.md、apps/desktop/bench/social.test.mjs、apps/desktop/chat/src/App.tsx），新增 6618 行 / 删除 4181 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "流水线与编排"
+      "repo": "krillinai/OpenCreator",
+      "owner": "krillinai",
+      "name": "OpenCreator",
+      "url": "https://github.com/krillinai/OpenCreator/commit/965510625694a049d5c7626b5db8bc264dd75711",
+      "date": "2026-12-31",
+      "headline": "OpenCreator 在前端 / 应用层 + 服务端接口 + 测试提交了一次大规模重构级改动，主题集中在模型与推理链路：feat(telemetry): tighten desktop usage reporting, task trace batching, and attribution",
+      "approach": "技术方案：commit「feat(telemetry): tighten desktop usage reporting, task trace batching, and attribution」落在 apps/daemon/src/api/server.ts、apps/daemon/src/creator/service.ts、apps/daemon/src/creator/stage-runner.ts、apps/daemon/src/gateway/account-service.ts 等 23 个文件，改动量 +1460 / -222，归类为「模型与推理链路」。",
+      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 23 个文件（如 apps/daemon/src/api/server.ts、apps/daemon/src/creator/service.ts、apps/daemon/src/creator/stage-runner.ts），新增 1460 行 / 删除 222 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "模型与推理链路"
     }
   ],
   "watch": {
-    "repo": "shinyobjectz/raea",
-    "url": "https://github.com/shinyobjectz/raea/commit/3c00501d20cc837138acc47da160e276f2f65a61",
+    "repo": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes/commit/0a4e9f54e12448b0d9e22de4dd6093311ac2f4b8",
     "date": "2026-12-30",
-    "text": "raea 在配置与参数 + 文档提交了一次大规模重构级改动，主题集中在编辑与后期能力：raea 0.3: Render Anything, written again",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +60470 / -2160280。"
+    "text": "hyperframes 在文档 + 界面组件 + 配置与参数提交了一次大规模重构级改动，主题集中在流水线与编排：chore(catalog): publish generated catalog",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +3263 / -1162。"
   },
   "scanned": 26,
-  "candidates": 65
+  "candidates": 60
 }
