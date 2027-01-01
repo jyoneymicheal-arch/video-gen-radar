@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T05:34:18.182Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T05:54:31.214Z",
   "lede": {
-    "bold": "今天的开源信号集中在模型与推理链路",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：Open-Generative-AI 推进了模型与推理链路；InvokeAI 推进了模型与推理链路；OpenCreator 推进了模型与推理链路。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在2 个方向：模型与推理链路、接口与集成",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：Open-Generative-AI 推进了模型与推理链路；OpenCreator 推进了模型与推理链路；LiveTalking 推进了接口与集成。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
@@ -11,29 +11,16 @@
       "repo": "Anil-matcha/Open-Generative-AI",
       "owner": "Anil-matcha",
       "name": "Open-Generative-AI",
-      "url": "https://github.com/Anil-matcha/Open-Generative-AI/commit/fcf630c685e153a3e2cdc95a4c137ff24d0e77be",
-      "date": "2026-12-30",
-      "headline": "Open-Generative-AI 在界面组件 + 前端 / 应用层 + 配置与参数提交了一次成块的结构性改动，主题集中在模型与推理链路：Add header mega-menus, invert dark-mode logos, and fill missing video model preview URLs",
-      "approach": "技术方案：commit「Add header mega-menus, invert dark-mode logos, and fill missing video model preview URLs」落在 app/home.css、components/AppNavbar.js、components/StandaloneShell.js、lib/header-menus.js 等 12 个文件，改动量 +1340 / -79，归类为「模型与推理链路」。",
+      "url": "https://github.com/Anil-matcha/Open-Generative-AI/commit/355f640322546f95120607e4882a7bdf3a9bede8",
+      "date": "2026-12-31",
+      "headline": "Open-Generative-AI 在文档 + 界面组件 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在模型与推理链路：Add Styles studio with Krea 2 LoRA presets and fix ImageStudio History view",
+      "approach": "技术方案：commit「Add Styles studio with Krea 2 LoRA presets and fix ImageStudio History view」落在 EFFECTS_UI_STYLE_PLAN.md、HOMEPAGE_UI_PLAN.md、app/home.css、components/AppNavbar.js 等 30 个文件，改动量 +3141 / -34，归类为「模型与推理链路」。",
       "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 12 个文件（如 app/home.css、components/AppNavbar.js、components/StandaloneShell.js），新增 1340 行 / 删除 79 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 30 个文件（如 EFFECTS_UI_STYLE_PLAN.md、HOMEPAGE_UI_PLAN.md、app/home.css），新增 3141 行 / 删除 34 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
       "theme": "模型与推理链路"
     },
     {
       "index": "02",
-      "repo": "invoke-ai/InvokeAI",
-      "owner": "invoke-ai",
-      "name": "InvokeAI",
-      "url": "https://github.com/invoke-ai/InvokeAI/commit/7fbd2787c30cc452b9af228742d61402530e5ec2",
-      "date": "2026-12-31",
-      "headline": "InvokeAI 在配置与参数 + 测试 + 文档提交了一次大规模重构级改动，主题集中在模型与推理链路：feat(models): separate weight storage from compute and save FP8, INT8 and NVFP4 copies",
-      "approach": "技术方案：commit「feat(models): separate weight storage from compute and save FP8, INT8 and NVFP4 copies」落在 .github/workflows/python-tests.yml、docs/src/content/docs/Users Guide/03.Models/01.introduction.mdx、docs/src/content/docs/Users Guide/03.Models/02.model-families.mdx、docs/src/content/docs/Users Guide/03.Models/03.model-format-support.mdx 等 300 个文件，改动量 +42928 / -2980，归类为「模型与推理链路」。",
-      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 300 个文件（如 .github/workflows/python-tests.yml、docs/src/content/docs/Users Guide/03.Models/01.introduction.mdx、docs/src/content/docs/Users Guide/03.Models/02.model-families.mdx），新增 42928 行 / 删除 2980 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "模型与推理链路"
-    },
-    {
-      "index": "03",
       "repo": "krillinai/OpenCreator",
       "owner": "krillinai",
       "name": "OpenCreator",
@@ -44,15 +31,28 @@
       "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
       "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 23 个文件（如 apps/daemon/src/api/server.ts、apps/daemon/src/creator/service.ts、apps/daemon/src/creator/stage-runner.ts），新增 1460 行 / 删除 222 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
       "theme": "模型与推理链路"
+    },
+    {
+      "index": "03",
+      "repo": "lipku/LiveTalking",
+      "owner": "lipku",
+      "name": "LiveTalking",
+      "url": "https://github.com/lipku/LiveTalking/commit/20af040f504172587f60314d8165e68329a82f95",
+      "date": "2026-12-31",
+      "headline": "LiveTalking 在Python 后端 / 模型侧 + 服务端接口 + 文档提交了一次大规模重构级改动，主题集中在接口与集成：feat: Refactor output session management and enhance API for RTMP, RTCPush, and VirtualCam, add LiveKit output support",
+      "approach": "技术方案：commit「feat: Refactor output session management and enhance API for RTMP, RTCPush, and VirtualCam, add LiveKit output support」落在 .gitignore、app.py、avatars/base_avatar.py、docs/api.md 等 17 个文件，改动量 +1289 / -218，归类为「接口与集成」。",
+      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 17 个文件（如 .gitignore、app.py、avatars/base_avatar.py），新增 1289 行 / 删除 218 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "接口与集成"
     }
   ],
   "watch": {
-    "repo": "heygen-com/hyperframes",
-    "url": "https://github.com/heygen-com/hyperframes/commit/0a4e9f54e12448b0d9e22de4dd6093311ac2f4b8",
-    "date": "2026-12-30",
-    "text": "hyperframes 在文档 + 界面组件 + 配置与参数提交了一次大规模重构级改动，主题集中在流水线与编排：chore(catalog): publish generated catalog",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +3263 / -1162。"
+    "repo": "mutonby/openshorts",
+    "url": "https://github.com/mutonby/openshorts/commit/af81331c2e0795a6541461d9384bd151ebbb5bc3",
+    "date": "2026-12-31",
+    "text": "openshorts 在Python 后端 / 模型侧 + 测试提交了一次大规模重构级改动，主题集中在接口与集成：feat(auth): refuse throwaway mailboxes when opening an account",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +12816 / -0。"
   },
   "scanned": 26,
-  "candidates": 60
+  "candidates": 69
 }
