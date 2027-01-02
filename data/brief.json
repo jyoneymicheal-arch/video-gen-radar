@@ -1,39 +1,13 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T05:54:31.214Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T05:23:39.764Z",
   "lede": {
-    "bold": "今天的开源信号集中在2 个方向：模型与推理链路、接口与集成",
-    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：Open-Generative-AI 推进了模型与推理链路；OpenCreator 推进了模型与推理链路；LiveTalking 推进了接口与集成。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
+    "bold": "今天的开源信号集中在接口与集成",
+    "body": "值得关注的不是单纯 Star 增长，而是已经落到代码里的变化：LiveTalking 推进了接口与集成；Open-Generative-AI 推进了接口与集成；openshorts 推进了接口与集成。以下结论全部基于当日 commit 的 diff 元数据，可点击卡片核对原始提交。"
   },
   "cards": [
     {
       "index": "01",
-      "repo": "Anil-matcha/Open-Generative-AI",
-      "owner": "Anil-matcha",
-      "name": "Open-Generative-AI",
-      "url": "https://github.com/Anil-matcha/Open-Generative-AI/commit/355f640322546f95120607e4882a7bdf3a9bede8",
-      "date": "2026-12-31",
-      "headline": "Open-Generative-AI 在文档 + 界面组件 + 前端 / 应用层提交了一次大规模重构级改动，主题集中在模型与推理链路：Add Styles studio with Krea 2 LoRA presets and fix ImageStudio History view",
-      "approach": "技术方案：commit「Add Styles studio with Krea 2 LoRA presets and fix ImageStudio History view」落在 EFFECTS_UI_STYLE_PLAN.md、HOMEPAGE_UI_PLAN.md、app/home.css、components/AppNavbar.js 等 30 个文件，改动量 +3141 / -34，归类为「模型与推理链路」。",
-      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 30 个文件（如 EFFECTS_UI_STYLE_PLAN.md、HOMEPAGE_UI_PLAN.md、app/home.css），新增 3141 行 / 删除 34 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "模型与推理链路"
-    },
-    {
-      "index": "02",
-      "repo": "krillinai/OpenCreator",
-      "owner": "krillinai",
-      "name": "OpenCreator",
-      "url": "https://github.com/krillinai/OpenCreator/commit/965510625694a049d5c7626b5db8bc264dd75711",
-      "date": "2026-12-31",
-      "headline": "OpenCreator 在前端 / 应用层 + 服务端接口 + 测试提交了一次大规模重构级改动，主题集中在模型与推理链路：feat(telemetry): tighten desktop usage reporting, task trace batching, and attribution",
-      "approach": "技术方案：commit「feat(telemetry): tighten desktop usage reporting, task trace batching, and attribution」落在 apps/daemon/src/api/server.ts、apps/daemon/src/creator/service.ts、apps/daemon/src/creator/stage-runner.ts、apps/daemon/src/gateway/account-service.ts 等 23 个文件，改动量 +1460 / -222，归类为「模型与推理链路」。",
-      "why": "为什么重要：模型侧改动直接决定输出画质与可控性，是能力边界的变化，而不是界面调整。",
-      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 23 个文件（如 apps/daemon/src/api/server.ts、apps/daemon/src/creator/service.ts、apps/daemon/src/creator/stage-runner.ts），新增 1460 行 / 删除 222 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
-      "theme": "模型与推理链路"
-    },
-    {
-      "index": "03",
       "repo": "lipku/LiveTalking",
       "owner": "lipku",
       "name": "LiveTalking",
@@ -44,15 +18,41 @@
       "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
       "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 17 个文件（如 .gitignore、app.py、avatars/base_avatar.py），新增 1289 行 / 删除 218 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
       "theme": "接口与集成"
+    },
+    {
+      "index": "02",
+      "repo": "Anil-matcha/Open-Generative-AI",
+      "owner": "Anil-matcha",
+      "name": "Open-Generative-AI",
+      "url": "https://github.com/Anil-matcha/Open-Generative-AI/commit/480cd98145283cfbc47a7d64f1d749d64df75e32",
+      "date": "2027-01-01",
+      "headline": "Open-Generative-AI 在前端 / 应用层 + 界面组件 + 配置与参数提交了一次成块的结构性改动，主题集中在接口与集成：Add Muse Video 2 models and Meta/Magi provider logos",
+      "approach": "技术方案：commit「Add Muse Video 2 models and Meta/Magi provider logos」落在 packages/studio/src/components/ImageStudio.jsx、packages/studio/src/components/VideoStudio.jsx、packages/studio/src/messages/en/videoStudio.json、packages/studio/src/messages/zh/videoStudio.json 等 11 个文件，改动量 +619 / -6，归类为「接口与集成」。",
+      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 11 个文件（如 packages/studio/src/components/ImageStudio.jsx、packages/studio/src/components/VideoStudio.jsx、packages/studio/src/messages/en/videoStudio.json），新增 619 行 / 删除 6 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "接口与集成"
+    },
+    {
+      "index": "03",
+      "repo": "mutonby/openshorts",
+      "owner": "mutonby",
+      "name": "openshorts",
+      "url": "https://github.com/mutonby/openshorts/commit/af81331c2e0795a6541461d9384bd151ebbb5bc3",
+      "date": "2026-12-31",
+      "headline": "openshorts 在Python 后端 / 模型侧 + 测试提交了一次大规模重构级改动，主题集中在接口与集成：feat(auth): refuse throwaway mailboxes when opening an account",
+      "approach": "技术方案：commit「feat(auth): refuse throwaway mailboxes when opening an account」落在 cloud/auth.py、cloud/disposable_signup_domains.txt、cloud/email_policy.py、cloud/oauth.py 等 6 个文件，改动量 +12816 / -0，归类为「接口与集成」。",
+      "why": "为什么重要：接口层收敛说明项目开始被别的系统当作依赖来集成，而不只是独立跑。",
+      "evidence": "证据边界：结论仅来自该 commit 的 diff 元数据 —— 涉及 6 个文件（如 cloud/auth.py、cloud/disposable_signup_domains.txt、cloud/email_policy.py），新增 12816 行 / 删除 0 行。未验证运行效果与实际产出质量，判断以代码结构变化为准。",
+      "theme": "接口与集成"
     }
   ],
   "watch": {
-    "repo": "mutonby/openshorts",
-    "url": "https://github.com/mutonby/openshorts/commit/af81331c2e0795a6541461d9384bd151ebbb5bc3",
-    "date": "2026-12-31",
-    "text": "openshorts 在Python 后端 / 模型侧 + 测试提交了一次大规模重构级改动，主题集中在接口与集成：feat(auth): refuse throwaway mailboxes when opening an account",
-    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +12816 / -0。"
+    "repo": "huggingface/diffusers",
+    "url": "https://github.com/huggingface/diffusers/commit/360dfa0a2bbb7407fe7aaa6a7c4d9df50d8e7a1a",
+    "date": "2027-01-01",
+    "text": "diffusers 在配置与参数 + 服务端接口 + 文档提交了一次大规模重构级改动，主题集中在模型与推理链路：Refactor Discrete Diffusion Pipelines and Schedulers to use Common Conventions",
+    "risk": "风险提示：单次 commit 不足以判断长期方向，需观察后续是否形成连续投入。改动量 +1800 / -1312。"
   },
   "scanned": 26,
-  "candidates": 69
+  "candidates": 49
 }
